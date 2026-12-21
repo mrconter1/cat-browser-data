@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T12:13:30+00:00",
+ "updated": "2026-12-21T15:27:10+00:00",
  "model": "anthropic/claude-haiku-5.5",
  "cats": [
   {
@@ -4493,7 +4493,7 @@
     "https://i0.wp.com/akutgruppen.com/wp-content/uploads/2021/05/20210424_185504.jpg?resize=800%2C450&ssl=1",
     "https://i0.wp.com/akutgruppen.com/wp-content/uploads/2021/05/20210424_194444-1.jpg?resize=800%2C405&ssl=1",
     "https://i0.wp.com/akutgruppen.com/wp-content/uploads/2021/05/20210424_195702.jpg?resize=800%2C450&ssl=1",
-    "https://i0.wp.com/akutgruppen.com/wp-content/uploads/2021/05/20210424_200029.jpg?resize=800%2C541&ssl=1"
+    "https://i0.wp.com/akutgruppen.com/wp-content/uploads/2021/05/20210424_200029.jpg?resize=800%2C542&ssl=1"
    ],
    "link": "https://akutgruppen.com/vara-katter/omvardnadskatter/maksiu/",
    "source": "Akutgruppen",
@@ -4976,46 +4976,47 @@
    }
   },
   {
-   "name": "Vera - BOKAD",
-   "details": "Född ca 2018, Inne/utekatt, Vi tror inte hon vill bo med hund eller småbarn.",
+   "name": "Sixten - BOKAD",
+   "details": "Född ca 2022, Inne/utekatt, Vi vet inte hur han är med andra katter.",
    "images": [
-    "https://vallentunakattcenter.se/wp-content/uploads/2026/08/Vera.jpg"
+    "https://vallentunakattcenter.se/wp-content/uploads/2026/12/Sixten.webp"
    ],
-   "link": "https://vallentunakattcenter.se/hemlosa-katter/katter-som-soker-nytt-hem/#Vera",
+   "link": "https://vallentunakattcenter.se/hemlosa-katter/katter-som-soker-nytt-hem/#Sixten",
    "source": "Vallentuna",
-   "age": "8 år",
-   "gender": "Hona",
+   "age": "4 år",
+   "gender": "Hane",
    "place": "Solgläntan, Vallentuna",
-   "description": "Född ca 2018\n\nInne/utekatt\n\nLilla Vera kom till oss ihop med flera andra katter eftersom deras ägare inte tog hand om dem ordentligt.\n\nHon är en blyg liten tjej som ofta gömmer sig under en filt, men när hon känner sig hemmastadd är hon väldigt gosig, följer efter en och jamar.\n\nHär på katthemmet bor hon med flera andra katter, så en kattkompis är nog inga problem om den är snäll.\n\nVi tror inte hon vill bo med hund eller småbarn.\n\nHon behöver behandla sina öron troligen livet ut 1-2 gånger i veckan, men det går bra att göra hemma och hon är snäll i hanteringen.\n\nHar du ett lugnt och förstående hem för denna försiktiga men gulliga tjej får du gärna skicka in en intresseanmälan!",
+   "description": "Född ca 2022\n\nInne/utekatt\n\nSixten kom till oss eftersom han en längre tid hållit till på en gård och var i dåligt skick.\n\nHan är en stor och rejäl katt, men en försiktig liten kille till sin personlighet.\n\nHan är väldigt snäll och låter sig hanteras, och har man bara lite tålamod med honom tycker han att det är gosigt att bli klappad och spinner då högljutt.\n\nVi tror inte att han vill bo med småbarn eller hund, barn från tonårsåldern går nog bra.\n\nVi vet inte hur han är med andra katter.\n\nHar du ett passande hem för denna fina kille får du gärna skicka in en intresseanmälan!",
    "lat": 59.534,
    "lon": 18.078,
    "facts": {
-    "name": "Vera",
+    "name": "Sixten",
     "booked": true,
-    "born": "2018",
+    "born": "2022",
     "approxAge": null,
-    "sex": "hona",
+    "sex": "hane",
     "coat": null,
     "longHair": null,
     "temperament": [
-     "blyg",
-     "kelen"
+     "kelen",
+     "lugn",
+     "blyg"
     ],
     "trustsPeople": "med tid",
-    "goodWithKids": null,
+    "goodWithKids": "äldre barn",
     "goodWithDogs": "nej",
-    "otherCats": "ok",
+    "otherCats": null,
     "adoptTogetherWith": [],
     "indoorOutdoor": null,
     "health": [
-     "behöver öronbehandling 1-2 gånger i veckan, troligen livet ut"
+     "var i dåligt skick när han kom till katthemmet"
     ],
-    "specialNeeds": true,
+    "specialNeeds": false,
     "diet": null,
-    "homeWanted": "Ett lugnt och förstående hem, helst utan hund och småbarn.",
-    "background": "Kom till katthemmet tillsammans med flera andra katter efter att deras ägare inte tagit hand om dem.",
-    "bio": "Jag gömmer mig under filten först, men ge mig tid så blir jag din gosiga skugga. 🐾",
-    "summary": "Blyg liten tjej som blir väldigt gosig när hon känner sig trygg."
+    "homeWanted": "Ett hem utan småbarn och hund, gärna med tonåringar och någon med tålamod.",
+    "background": "Han hade hållit till på en gård en längre tid innan han kom till katthemmet.",
+    "bio": "Jag är en stor kille med försiktigt humör. Ge mig lite tid, så spinner jag högljutt 😺",
+    "summary": "Stor, snäll och försiktig kille som spinner högt när han litar på dig."
    }
   },
   {
