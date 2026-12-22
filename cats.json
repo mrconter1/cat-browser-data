@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-22T12:13:25+00:00",
+ "updated": "2026-12-22T15:44:40+00:00",
  "model": "anthropic/claude-haiku-5.5",
  "cats": [
+  {
+   "name": "Malena 2",
+   "details": "Honkatt, 2 år, Akuthem, Specialbehov",
+   "images": [
+    "https://www.katthemmet.nu/upl/images/1338829/malena3-red3.jpg?t=851082480",
+    "https://www.katthemmet.nu/upl/images/1338828/malena1-red.jpg?t=851082480",
+    "https://www.katthemmet.nu/upl/images/1338831/malena6-red.jpg?t=851082480",
+    "https://www.katthemmet.nu/upl/images/1338830/malena4-red.jpg?t=851082480"
+   ],
+   "link": "https://www.katthemmet.nu/katter/akuthem/malena-2",
+   "source": "Katthemmet",
+   "age": "2 år",
+   "gender": "Honkatt",
+   "place": "Stockholms Katthem, akuthem",
+   "description": "MALENA 2 är en brunmaskad perser född i maj 2024.\nHon kom till Katthemmet efter att hon hittats utomhus av en privatperson. De hittade hennes ägare som i sin tur inte ville ha tillbaka henne och då kom hon till oss.\nAkutmatte berättar\nMalena har visat sig vara världens underbaraste katt. Hon var väldigt försiktig och tillbakadragen till en början hos mig. Men plötsligt efter fyra dagar hoppade hon upp i sängen och visade hur kelig hon är. Jag har aldrig varit med om någon så kärleksfull katt.\nOm hon får som hon vill ligger hon i knät och blir klappad hela dagen, vilket hon älskar. Avbrott vill hon ha för lek med bollar, vippor och annat som kan jagas ett par gånger om dagen.\nHon vill inte vara ensam långa stunder utan behöver mycket sällskap och är nästan hela tiden där jag är. Hon är ganska lättskrämd så de gånger jag fått besök har hon hållit sig gömd hela tiden och kommit fram först när de gått. Hon bör därför vara i ett lugnt hem utan barn hos någon som är hemma mycket.\nVi tror att Malena kan passa både som ensamkatt, men också med en snäll kattkompis.",
+   "lat": 59.4,
+   "lon": 17.95
+  },
   {
    "name": "Hayden",
    "details": "Hankatt, 4 månader, Katthem, Specialbehov, Vill ha kompis",
