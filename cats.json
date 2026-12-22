@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T06:13:25+00:00",
+ "updated": "2026-12-22T12:13:25+00:00",
  "model": "anthropic/claude-haiku-5.5",
  "cats": [
   {
@@ -660,50 +660,6 @@
     "background": "Kom från ett misärshem där katterna förökat sig okontrollerat.",
     "bio": "Svart med vit medaljong, skygg än men bakom gardinen väntar en social tjej. Ge mig tid 🐾",
     "summary": "Svart honkatt med medaljong, skygg men social under ytan; söker lugnt hem utan barn."
-   }
-  },
-  {
-   "name": "Francoi",
-   "details": "Hankatt, 2 år, Akuthem, Vill ha kompis",
-   "images": [
-    "https://www.katthemmet.nu/upl/images/1328344/francoi-1-red.jpg?t=848313720",
-    "https://www.katthemmet.nu/upl/images/1328345/francoi1-red1.jpg?t=848313720",
-    "https://www.katthemmet.nu/upl/images/1328346/francoi2-red.jpg?t=848313720"
-   ],
-   "link": "https://www.katthemmet.nu/katter/akuthem/francoi",
-   "source": "Katthemmet",
-   "age": "2 år",
-   "gender": "Hankatt",
-   "place": "Stockholms Katthem, akuthem",
-   "description": "FRANCOI är en svart/vit hankatt född ca 2024.\nHan kom till Katthemmet tillsammans med många andra katter som levt tillsammans, hemlösa i en kattkoloni i Frögärde.\nAkutmatte berättar:\nFrancoi är en otroligt karismatisk kille, som älskar andra katter och trivs i flock. Hans bakgrund gör honom lite försiktig när det gäller oss människor, men om man undviker hastiga rörelser så håller han sig gärna nära och går att klappa. Just snabba rörelser är han extra känslig för, så han passar inte in i en familj med yngre barn. Francoi har verkligen barnasinnet kvar och verkar kunna leka hur mycket som helst, med andra katter eller laserpekare. Kattgodiset Dreamies är det bästa han vet och är en bra väg till hans hjärta, katt-tonfisk är en annan favorit. Har du andra sällskapliga katter och gillar utmaningen som det innebär med en smått försiktig katt, så är det här katten för dig! Francoi har mycket potential och när han får tid på sig och känner sig trygg kommer inget stoppa honom.\nVill du erbjuda Francoi hans för-alltid-hem? Mejla oss på info@katthemmet.nu så förmedlar vi kontakten med akuthemmet.",
-   "lat": 59.4,
-   "lon": 17.95,
-   "facts": {
-    "name": "Francoi",
-    "booked": false,
-    "born": "2024",
-    "approxAge": null,
-    "sex": "hane",
-    "coat": "svart/vit",
-    "longHair": null,
-    "temperament": [
-     "social",
-     "lekfull",
-     "kelen"
-    ],
-    "trustsPeople": "med tid",
-    "goodWithKids": "äldre barn",
-    "goodWithDogs": null,
-    "otherCats": "gärna kompis",
-    "adoptTogetherWith": [],
-    "indoorOutdoor": null,
-    "health": [],
-    "specialNeeds": false,
-    "diet": "Favoriter: Dreamies och katt-tonfisk",
-    "homeWanted": "Ett för-alltid-hem med andra sällskapliga katter, gärna med tålamod för en försiktig katt, utan yngre barn.",
-    "background": "Hemlös från en kattkoloni i Frögärde, kom till Katthemmet tillsammans med många andra katter.",
-    "bio": "Lugna händer, Dreamies och en kattkompis gör mig glad. Snabba rörelser är inte min grej.",
-    "summary": "Karismatisk svartvit hankatt som älskar andra katter, lek och Dreamies. Lugn med tid."
    }
   },
   {
