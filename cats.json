@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:44:40+00:00",
+ "updated": "2026-12-22T18:13:30+00:00",
  "model": "anthropic/claude-haiku-5.5",
  "cats": [
   {
@@ -369,8 +369,8 @@
    "name": "Camelina",
    "details": "Honkatt, 4 år, Katthem",
    "images": [
-    "https://www.katthemmet.nu/upl/images/1336977/camelina-3-red.jpg?t=849631260",
-    "https://www.katthemmet.nu/upl/images/1336976/camelina-2-red.jpg?t=849631260"
+    "https://www.katthemmet.nu/upl/images/1339487/camelina-4-red.jpg?t=851280000",
+    "https://www.katthemmet.nu/upl/images/1339486/camelina-3-red.jpg?t=851280000"
    ],
    "link": "https://www.katthemmet.nu/katter/katthem/camelina",
    "source": "Katthemmet",
@@ -417,9 +417,9 @@
    "name": "Hevea",
    "details": "Honkatt, 4 år, Katthem",
    "images": [
-    "https://www.katthemmet.nu/upl/images/1336980/hevea-red.jpg?t=849631260",
-    "https://www.katthemmet.nu/upl/images/1336979/hevea-10-red.jpg?t=849631260",
-    "https://www.katthemmet.nu/upl/images/1336978/hevea-3-red.jpg?t=849631260"
+    "https://www.katthemmet.nu/upl/images/1339489/hevea-6-red.jpg?t=851280000",
+    "https://www.katthemmet.nu/upl/images/1339488/hevea-5-red.jpg?t=851280000",
+    "https://www.katthemmet.nu/upl/images/1336979/hevea-10-red.jpg?t=849631260"
    ],
    "link": "https://www.katthemmet.nu/katter/katthem/hevea",
    "source": "Katthemmet",
