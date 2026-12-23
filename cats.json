@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:33:18+00:00",
+ "updated": "2026-12-23T15:13:32+00:00",
  "model": "anthropic/claude-haiku-5.5",
  "cats": [
   {
@@ -5019,6 +5019,47 @@
     "background": "Han hade hållit till på en gård en längre tid innan han kom till katthemmet.",
     "bio": "Jag är en stor kille med försiktigt humör. Ge mig lite tid, så spinner jag högljutt 😺",
     "summary": "Stor, snäll och försiktig kille som spinner högt när han litar på dig."
+   }
+  },
+  {
+   "name": "Peppar",
+   "details": "Född 2020, Vill få möjlighet att gå ut, Han är en social och gosig katt som gillar sällskap., Eftersom han är långhårig behöver han regelbunden pälsvård., Vi tror att han kan funka bra med barn från s",
+   "images": [
+    "https://vallentunakattcenter.se/wp-content/uploads/2026/12/Peppar.webp"
+   ],
+   "link": "https://vallentunakattcenter.se/hemlosa-katter/katter-som-soker-nytt-hem/#Peppar",
+   "source": "Vallentuna",
+   "age": "6 år",
+   "gender": "Hane",
+   "place": "Solgläntan, Vallentuna",
+   "description": "Född 2020\n\nVill få möjlighet att gå ut\n\nGulliga Peppar kom till oss efter att hans ägare separerat, vilket gjorde att han behövde vara ensam hemma väldigt mycket.\n\nDet trivdes han inte med så nu söker han efter ett hem där han får möjlighet att gå in och ut som han vill, och med inte alltför mycket ensamtid.\n\nHan är en social och gosig katt som gillar sällskap.\n\nEftersom han är långhårig behöver han regelbunden pälsvård.\n\nVi tror att han kan funka bra med barn från skolåldern.\n\nHan har ingen vana av andra hundar eller katter så vi tror att han passar bäst i ett hem utan annan katt/hund.\n\nPrecis som många andra katter ogillar han att åka bil och blir stressad av det, så det vill han gärna undvika.\n\nHar du ett passande hem för denna fina kille får du gärna skicka in en intresseanmälan!",
+   "lat": 59.534,
+   "lon": 18.078,
+   "facts": {
+    "name": "Peppar",
+    "booked": false,
+    "born": "2020",
+    "approxAge": null,
+    "sex": "hane",
+    "coat": "långhårig, behöver regelbunden pälsvård",
+    "longHair": true,
+    "temperament": [
+     "kelen",
+     "social"
+    ],
+    "trustsPeople": null,
+    "goodWithKids": "äldre barn",
+    "goodWithDogs": "nej",
+    "otherCats": "ensamkatt",
+    "adoptTogetherWith": [],
+    "indoorOutdoor": "ute",
+    "health": [],
+    "specialNeeds": false,
+    "diet": null,
+    "homeWanted": "Ett hem där han kan gå in och ut som han vill, med inte alltför mycket ensamtid och utan annan katt eller hund.",
+    "background": "Kom till katthemmet efter att hans ägare separerat och han fick vara ensam hemma för mycket.",
+    "bio": "Jag är en gosig och social kille som gillar sällskap. Lite långhårig, så borsta gärna mig! 🐱",
+    "summary": "Gosig, social långhårig kille som söker hem med utevistelse och gott om sällskap."
    }
   },
   {
