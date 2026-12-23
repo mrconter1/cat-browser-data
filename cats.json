@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:13:30+00:00",
+ "updated": "2026-12-23T12:33:18+00:00",
  "model": "anthropic/claude-haiku-5.5",
  "cats": [
   {
@@ -18,7 +18,35 @@
    "place": "Stockholms Katthem, akuthem",
    "description": "MALENA 2 är en brunmaskad perser född i maj 2024.\nHon kom till Katthemmet efter att hon hittats utomhus av en privatperson. De hittade hennes ägare som i sin tur inte ville ha tillbaka henne och då kom hon till oss.\nAkutmatte berättar\nMalena har visat sig vara världens underbaraste katt. Hon var väldigt försiktig och tillbakadragen till en början hos mig. Men plötsligt efter fyra dagar hoppade hon upp i sängen och visade hur kelig hon är. Jag har aldrig varit med om någon så kärleksfull katt.\nOm hon får som hon vill ligger hon i knät och blir klappad hela dagen, vilket hon älskar. Avbrott vill hon ha för lek med bollar, vippor och annat som kan jagas ett par gånger om dagen.\nHon vill inte vara ensam långa stunder utan behöver mycket sällskap och är nästan hela tiden där jag är. Hon är ganska lättskrämd så de gånger jag fått besök har hon hållit sig gömd hela tiden och kommit fram först när de gått. Hon bör därför vara i ett lugnt hem utan barn hos någon som är hemma mycket.\nVi tror att Malena kan passa både som ensamkatt, men också med en snäll kattkompis.",
    "lat": 59.4,
-   "lon": 17.95
+   "lon": 17.95,
+   "facts": {
+    "name": "Malena",
+    "booked": false,
+    "born": "2024-05",
+    "approxAge": null,
+    "sex": "hona",
+    "coat": "brunmaskad",
+    "longHair": true,
+    "temperament": [
+     "kelen",
+     "lekfull",
+     "blyg",
+     "rädd"
+    ],
+    "trustsPeople": "med tid",
+    "goodWithKids": "nej",
+    "goodWithDogs": null,
+    "otherCats": "ok",
+    "adoptTogetherWith": [],
+    "indoorOutdoor": null,
+    "health": [],
+    "specialNeeds": true,
+    "diet": null,
+    "homeWanted": "Ett lugnt hem utan barn, hos någon som är hemma mycket.",
+    "background": "Hittades utomhus av en privatperson, och hennes ägare ville inte ha tillbaka henne.",
+    "bio": "Lite skraj för främlingar, men när jag litar på dig vill jag ligga i knät hela dagen.",
+    "summary": "Kelig brunmaskad perser som är lättskrämd men älskar knä och lek."
+   }
   },
   {
    "name": "Hayden",
@@ -1656,28 +1684,28 @@
   },
   {
    "name": "Luddie",
-   "details": "Honkatt, 2 år, Akuthem, Specialbehov, Passar i barnfamilj",
+   "details": "Honkatt, 2 år, Katthem, Specialbehov, Passar i barnfamilj",
    "images": [
     "https://www.katthemmet.nu/upl/images/1302999/luddie1-red.jpg?t=846354540",
     "https://www.katthemmet.nu/upl/images/1303002/luddie4-red.jpg?t=846354540",
     "https://www.katthemmet.nu/upl/images/1303001/luddie3-red.jpg?t=846354540",
     "https://www.katthemmet.nu/upl/images/1303000/luddie2-red.jpg?t=846354540"
    ],
-   "link": "https://www.katthemmet.nu/katter/akuthem/luddie",
+   "link": "https://www.katthemmet.nu/katter/katthem/luddie",
    "source": "Katthemmet",
    "age": "2 år",
    "gender": "Honkatt",
-   "place": "Stockholms Katthem, akuthem",
-   "description": "LUDDIE är en svartsköldpadda och vit honkatt född ca okt 2024.\nLuddie bodde tidigare som stallkatt nere i Skåne men skulle skjutas av gårdsägarna då de blivit \"för många\" katter. En person räddade henne där ifrån men hen hade inte råd med vården och vi fick ta över ägandeskapet.\nAkutmatte berättar:\nLuddie är en väldigt charmig katt med personlighet bra mycket större än sin lilla kroppshydda. Trots en tuff start i livet är hon nyfiken, tillgiven och lekfull. Hon vill busa med allt och alla. Vi leker ofta kurragömma, tafatt och \"chicken race\". Ibland leker hon så vilt att hon måste hämta andan en stund efteråt. Men hon tycker det är onödigt att ta sin astmamedicin. Hon inspekterar närgånget både rensning av lådan och när hantverkare fixar elementet. Är ingen lekkamrat tillgänglig hämtar hon själv favoritleksaken i lådan, jagar bollar eller försöker helt sonika fånga sin korta svans. Hon visar tydligt tillgivenhet genom \"glädjeskak\" på svansen, att vara nära och gosa. När hon vill gosa sträcker hon sig upp mot knät tills man lyfter upp henne och då kurar hon ihop sig på armen och kattpussar en under högljutt spinnande. Hon är sällan missnöjd men blir hon sur (tex om man tvingar i henne medicin) kan hon ge riktigt \"stinkey eye\" - det går över rätt fort. Hon tycker väldigt mycket om att titta på Luffarlasse på TV och på grannkatterna genom fönstret, så vi tror att hon kan trivas med annat kattsällskap. Hon funkar bra med barn.\nVill du erbjuda Luddie hennes för-alltid-hem? Mejla oss på info@katthemmet.nu så förmedlar vi kontakten med akuthemmet.",
-   "lat": 59.4,
-   "lon": 17.95,
+   "place": "Stockholms Katthem, katthemmet i Stockholm",
+   "description": "LUDDIE är en svartsköldpadda och vit honkatt född ca okt 2024.\nLuddie bodde tidigare som stallkatt nere i Skåne men skulle skjutas av gårdsägarna då de blivit \"för många\" katter. En person räddade henne där ifrån men hen hade inte råd med vården och vi fick ta över ägandeskapet.\nFd akutmatte berättar:\nLuddie är en väldigt charmig katt med personlighet bra mycket större än sin lilla kroppshydda. Trots en tuff start i livet är hon nyfiken, tillgiven och lekfull. Hon vill busa med allt och alla. Vi leker ofta kurragömma, tafatt och \"chicken race\". Ibland leker hon så vilt att hon måste hämta andan en stund efteråt. Men hon tycker det är onödigt att ta sin astmamedicin. Hon inspekterar närgånget både rensning av lådan och när hantverkare fixar elementet. Är ingen lekkamrat tillgänglig hämtar hon själv favoritleksaken i lådan, jagar bollar eller försöker helt sonika fånga sin korta svans. Hon visar tydligt tillgivenhet genom \"glädjeskak\" på svansen, att vara nära och gosa. När hon vill gosa sträcker hon sig upp mot knät tills man lyfter upp henne och då kurar hon ihop sig på armen och kattpussar en under högljutt spinnande. Hon är sällan missnöjd men blir hon sur (tex om man tvingar i henne medicin) kan hon ge riktigt \"stinkey eye\" - det går över rätt fort. Hon tycker väldigt mycket om att titta på Luffarlasse på TV och på grannkatterna genom fönstret, så vi tror att hon kan trivas med annat kattsällskap. Hon funkar bra med barn.\nÄr du intresserad av att adoptera katt? Boka en tid för besök på Katthemmet.",
+   "lat": 59.294,
+   "lon": 18.085,
    "facts": {
     "name": "Luddie",
     "booked": false,
     "born": "2024-10",
     "approxAge": null,
     "sex": "hona",
-    "coat": "svartsköldpaddsmönstrad med vitt",
+    "coat": "svartsköldpadda och vit",
     "longHair": null,
     "temperament": [
      "kelen",
@@ -1693,14 +1721,14 @@
     "adoptTogetherWith": [],
     "indoorOutdoor": null,
     "health": [
-     "astma, behöver astmamedicin som hon inte gillar"
+     "astma, behöver medicin som hon inte gillar att ta"
     ],
     "specialNeeds": true,
     "diet": null,
-    "homeWanted": "Ett för-alltid-hem, gärna i en barnfamilj.",
-    "background": "Räddades från en gård i Skåne där hon som stallkatt skulle avlivas, och togs sedan över av Katthemmet.",
-    "bio": "Liten kropp, stor personlighet. Jag busar, gosar och spinner högt. Medicinen gillar jag inte alls.",
-    "summary": "Stor personlighet i liten kropp: lekfull, kelen stallräddare med astma."
+    "homeWanted": "En barnfamilj passar henne bra.",
+    "background": "Räddades från en skånsk gård där hon skulle avlivas. Hon togs om hand av en privatperson som inte hade råd med vården, och Katthemmet tog över ägandet.",
+    "bio": "Liten kropp, stor personlighet. Jag busar tills jag måste hämta andan och gosar när du lyfter mig.",
+    "summary": "Pigg svart-vit lekskrutt med stor personlighet och astma, passar barnfamilj."
    }
   },
   {
