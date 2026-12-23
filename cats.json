@@ -1,7 +1,98 @@
 {
- "updated": "2026-12-23T15:13:32+00:00",
+ "updated": "2026-12-23T21:16:27+00:00",
  "model": "anthropic/claude-haiku-5.5",
  "cats": [
+  {
+   "name": "Sose",
+   "details": "Hankatt, 8 månader, Katthem, Vill ha kompis",
+   "images": [
+    "https://www.katthemmet.nu/upl/images/1339431/sose-3-red.jpg?t=851271180",
+    "https://www.katthemmet.nu/upl/images/1339430/sose-2-red.jpg?t=851271180"
+   ],
+   "link": "https://www.katthemmet.nu/katter/katthem/sose",
+   "source": "Katthemmet",
+   "age": "8 månader",
+   "gender": "Hankatt",
+   "place": "Stockholms Katthem, katthemmet i Stockholm",
+   "description": "SOSE är en bruntigré/spotted och vit hankatt född i april 2026.\nHan kom till Katthemmet tillsammans med sin bror Dobbe efter att ägarnas hona fått ungar. Då de inte lyckades omplacera bröderna på egen hand fick de komma till oss.\nFd akuthusse berättar\nSose är en försiktig och lite blyg katt som behöver få lära känna nya människor i sin egen takt. När Sose väl känner sig trygg kommer den gosiga och lekfulla personligheten fram. Några av favoritsysselsättningarna är att mysa, leka och framför allt äta god mat.\nKillarna söker nu ett gemensamt hem där de får mycket kärlek. Då Sose är lite oroligt lagd bör de inte bo med de allra yngsta barnen. Men äldre, kattvana barn som respekterar deras gränser ska gå bra.\nÄr du intresserad av att adoptera katt? Boka en tid för besök på Katthemmet.",
+   "lat": 59.294,
+   "lon": 18.085,
+   "facts": {
+    "name": "Sose",
+    "booked": false,
+    "born": "2026-04",
+    "approxAge": null,
+    "sex": "hane",
+    "coat": "bruntigré/spotted och vit",
+    "longHair": null,
+    "temperament": [
+     "blyg",
+     "kelen",
+     "lekfull",
+     "matglad"
+    ],
+    "trustsPeople": "med tid",
+    "goodWithKids": "äldre barn",
+    "goodWithDogs": null,
+    "otherCats": "måste ha kompis",
+    "adoptTogetherWith": [
+     "Dobbe"
+    ],
+    "indoorOutdoor": null,
+    "health": null,
+    "specialNeeds": false,
+    "diet": null,
+    "homeWanted": "Ett gemensamt hem med mycket kärlek, utan de allra yngsta barnen.",
+    "background": "Kom till Katthemmet tillsammans med brodern Dobbe från sina tidigare ägare.",
+    "bio": "Lite blyg i början, men ge mig tid så blir jag en gosig mysmaskin. Och mat, mat är viktigt.",
+    "summary": "Blyg spotted-kille som blir gosig med tid, och vill flytta tillsammans med brodern Dobbe."
+   }
+  },
+  {
+   "name": "Dobbe",
+   "details": "Hankatt, 8 månader, Katthem, Vill ha kompis",
+   "images": [
+    "https://www.katthemmet.nu/upl/images/1339429/dobbe-4-red.jpg?t=851271180",
+    "https://www.katthemmet.nu/upl/images/1339428/dobbe-3-red.jpg?t=851271180"
+   ],
+   "link": "https://www.katthemmet.nu/katter/katthem/dobbe",
+   "source": "Katthemmet",
+   "age": "8 månader",
+   "gender": "Hankatt",
+   "place": "Stockholms Katthem, katthemmet i Stockholm",
+   "description": "DOBBE är en bruntigré och vit hankatt född i april 2026.\nHan kom till Katthemmet tillsammans med sin bror Sose efter att ägarnas hona fått ungar. Då de inte lyckades omplacera bröderna på egen hand fick de komma till oss.\nFd akuthusse berättar\nDobbe är en nyfiken, modig och lekfull katt som gärna utforskar sin omgivning. Det finns alltid något spännande att upptäcka eller leka med! Trots sin äventyrliga sida uppskattar Dobbe även närhet och gos, allra helst på morgonen då dagen gärna inleds med en mysstund.\nKillarna söker nu ett gemensamt hem där de får mycket kärlek. Då Sose är lite oroligt lagd bör de inte bo med de allra yngsta barnen. Men äldre, kattvana barn som respekterar deras gränser ska gå bra.\nÄr du intresserad av att adoptera katt? Boka en tid för besök på Katthemmet.",
+   "lat": 59.294,
+   "lon": 18.085,
+   "facts": {
+    "name": "Dobbe",
+    "booked": false,
+    "born": "2026-04",
+    "approxAge": null,
+    "sex": "hane",
+    "coat": "bruntigrerad och vit",
+    "longHair": null,
+    "temperament": [
+     "nyfiken",
+     "lekfull",
+     "kelen"
+    ],
+    "trustsPeople": null,
+    "goodWithKids": "äldre barn",
+    "goodWithDogs": null,
+    "otherCats": "måste ha kompis",
+    "adoptTogetherWith": [
+     "Sose"
+    ],
+    "indoorOutdoor": null,
+    "health": [],
+    "specialNeeds": false,
+    "diet": null,
+    "homeWanted": "Ett gemensamt hem med mycket kärlek, inte med de allra yngsta barnen.",
+    "background": "Kom till Katthemmet tillsammans med sin bror Sose när ägarnas hona fått ungar.",
+    "bio": "Äventyrlig på dagen, gosig på morgonen. Jag och brorsan Sose vill flytta tillsammans!",
+    "summary": "Nyfiken, lekfull bruntigré som söker ett gemensamt hem med brorsan Sose."
+   }
+  },
   {
    "name": "Malena 2",
    "details": "Honkatt, 2 år, Akuthem, Specialbehov",
@@ -395,7 +486,7 @@
   },
   {
    "name": "Camelina",
-   "details": "Honkatt, 4 år, Katthem",
+   "details": "Honkatt, 4 år, Katthem, Vill ha kompis",
    "images": [
     "https://www.katthemmet.nu/upl/images/1339487/camelina-4-red.jpg?t=851280000",
     "https://www.katthemmet.nu/upl/images/1339486/camelina-3-red.jpg?t=851280000"
@@ -417,12 +508,11 @@
     "coat": "svartsilversköldpaddstabby och vit",
     "longHair": null,
     "temperament": [
-     "blyg",
      "nyfiken",
+     "blyg",
      "lekfull",
      "kelen",
-     "självständig",
-     "matglad"
+     "självständig"
     ],
     "trustsPeople": "med tid",
     "goodWithKids": "nej",
@@ -435,15 +525,15 @@
     "health": [],
     "specialNeeds": false,
     "diet": null,
-    "homeWanted": "Ett lugnt hem utan livlig barnfamilj, där de får mycket kärlek.",
-    "background": "Levde hemlös tillsammans med Hevea i en stor kattkoloni i Frögärde.",
-    "bio": "Tuff på utsidan, lite skygg på insidan. Ge mig tid, snörleksaker och lite korv, så smälter jag.",
-    "summary": "Blyg tuffing som vill flytta tillsammans med Hevea till ett lugnt hem med mys."
+    "homeWanted": "Ett lugnt hem med mycket kärlek, inte en livlig barnfamilj.",
+    "background": "Kom till Katthemmet från en stor kattkoloni i Frögärde, tillsammans med Hevea och andra katter.",
+    "bio": "Tuff fasad, men bakom den är jag lite skygg. Jag gillar mys, snörleksaker och doften av stekt korv.",
+    "summary": "Blyg men modig honkatt som vill ha ett lugnt hem tillsammans med sin kompis Hevea."
    }
   },
   {
    "name": "Hevea",
-   "details": "Honkatt, 4 år, Katthem",
+   "details": "Honkatt, 4 år, Katthem, Vill ha kompis",
    "images": [
     "https://www.katthemmet.nu/upl/images/1339489/hevea-6-red.jpg?t=851280000",
     "https://www.katthemmet.nu/upl/images/1339488/hevea-5-red.jpg?t=851280000",
@@ -463,27 +553,26 @@
     "born": "2022",
     "approxAge": null,
     "sex": "hona",
-    "coat": "grå sköldpaddstabby med vitt",
+    "coat": "gråsköldpaddstabby och vit",
     "longHair": true,
     "temperament": [
      "kelen",
      "lekfull",
-     "nyfiken",
-     "pratig"
+     "nyfiken"
     ],
     "trustsPeople": "ja",
     "goodWithKids": null,
     "goodWithDogs": null,
-    "otherCats": "ok",
+    "otherCats": "gärna kompis",
     "adoptTogetherWith": [],
     "indoorOutdoor": null,
     "health": [],
     "specialNeeds": false,
     "diet": null,
     "homeWanted": null,
-    "background": "Kom från en stor kattkoloni i Frögärde, där hon levde hemlös tillsammans med många andra katter.",
-    "bio": "Först lite skraj, nu kelig och pratig. Tapeter och dörrkarmar får gärna vara min lekplats.",
-    "summary": "Kelig, pratig gråtabby som älskar lek, snören och att bli borstad."
+    "background": "Kom från en stor kattkoloni i Frögärde, där hon levde hemlös tillsammans med andra katter.",
+    "bio": "Var först lite rädd och klöskarp, men nu mest kelig och jamsig. Borstning och snörelek är bäst!",
+    "summary": "Kelig, jamsig gråsköldpaddstabby som älskar lek och gärna klöser på dörrkarmar."
    }
   },
   {
@@ -1332,50 +1421,6 @@
    }
   },
   {
-   "name": "Blue Ivy",
-   "details": "Honkatt, 6 år, Katthem, Passar i barnfamilj",
-   "images": [
-    "https://www.katthemmet.nu/upl/images/1337071/blue-ivy-6-red.jpg?t=849781680",
-    "https://www.katthemmet.nu/upl/images/1337070/blue-ivy-4-red.jpg?t=849781680",
-    "https://www.katthemmet.nu/upl/images/1314695/gillis-ivy-blue-3-red.jpg?t=847544580"
-   ],
-   "link": "https://www.katthemmet.nu/katter/katthem/blue-ivy",
-   "source": "Katthemmet",
-   "age": "6 år",
-   "gender": "Honkatt",
-   "place": "Stockholms Katthem, katthemmet i Stockholm",
-   "description": "BLUE IVY är en grå honkatt född ca juni 2020.\nHon kom till Katthemmet från ett vanvårdshem tillsammans med bland andra Balint och Brahim tack vare vårt samarbete med Länsstyrelsen i Västmanland. Hon fick ett hem tillsammans med Gillis i april 2021, men i oktober 2026 kom de tillbaka då mattes nya partner visade sig vara allergisk mot katt.\nFd matte berättar\nGillis och Blue Ivy är två supersnälla katter med två något olika personligheter!\nBlue Ivy, också kallad Blåsan och Lovis, är en modig och nyfiken liten tjej som gärna var redo att hälsa precis vid dörren när jag kom hem, följde med en både in i köket å på toan för att ha span vad jag än gjorde. Hon gillar att gosa på sina villkor och gillar att bli klappad och kliad över både huvud, bröst och mage.",
-   "lat": 59.294,
-   "lon": 18.085,
-   "facts": {
-    "name": "Blue Ivy",
-    "booked": false,
-    "born": "2020-06",
-    "approxAge": null,
-    "sex": "hona",
-    "coat": "grå",
-    "longHair": null,
-    "temperament": [
-     "kelen",
-     "social",
-     "nyfiken"
-    ],
-    "trustsPeople": "ja",
-    "goodWithKids": "ja",
-    "goodWithDogs": null,
-    "otherCats": null,
-    "adoptTogetherWith": [],
-    "indoorOutdoor": null,
-    "health": [],
-    "specialNeeds": false,
-    "diet": null,
-    "homeWanted": "Söker ett hem i barnfamilj.",
-    "background": "Kom från ett vanvårdshem via Länsstyrelsen i Västmanland och bodde tidigare med Gillis.",
-    "bio": "Jag är modig, nyfiken och alltid med i köket. Klappa mig gärna, men på mina villkor!",
-    "summary": "Modig, nyfiken grå tjej som hälsar vid dörren och gosar på sina villkor."
-   }
-  },
-  {
    "name": "Alexius",
    "details": "Hankatt, 7 år, Katthem",
    "images": [
@@ -1417,49 +1462,6 @@
     "background": "Kom till Katthemmet från ett vanvårdshem där han bott hela sitt liv.",
     "bio": "Livsnjutare med fönsterplats. Mat i liggande, kindkli när humöret är på, men igloon är helt min. 😼",
     "summary": "Gråtigré som älskar fönsterspaning, fågelkvitter och kindkli på sina egna villkor."
-   }
-  },
-  {
-   "name": "Gillis",
-   "details": "Hankatt, 6 år, Katthem, Passar i barnfamilj",
-   "images": [
-    "https://www.katthemmet.nu/upl/images/1337069/gillis-11-red.jpg?t=849781560",
-    "https://www.katthemmet.nu/upl/images/1337067/gillis-2-red.jpg?t=849781560",
-    "https://www.katthemmet.nu/upl/images/1337068/gillis-5-red.jpg?t=849781560",
-    "https://www.katthemmet.nu/upl/images/1314688/gillis-ivy-blue-2-red.jpg?t=847544580"
-   ],
-   "link": "https://www.katthemmet.nu/katter/katthem/gillis",
-   "source": "Katthemmet",
-   "age": "6 år",
-   "gender": "Hankatt",
-   "place": "Stockholms Katthem, katthemmet i Stockholm",
-   "description": "GILLIS är en bruntigré och vit hankatt född sommaren 2020.\nHan kom till Katthemmet tillsammans med flera andra katter från en liten koloni på Gålö. Han fick ett hem tillsammans med Blue Ivy i april 2021, men i oktober 2026 kom de tillbaka då mattes nya partner visade sig vara allergisk mot katt.\nFd matte berättar\nGillis och Blue Ivy är två supersnälla katter med två något olika personligheter!\nBlue Ivy, också kallad Blåsan och Lovis, är en modig och nyfiken liten tjej som gärna var redo att hälsa precis vid dörren när jag kom hem, följde med en både in i köket å på toan för att ha span vad jag än gjorde. Hon gillar att gosa på sina villkor och gillar att bli klappad och kliad över både huvud, bröst och mage.",
-   "lat": 59.294,
-   "lon": 18.085,
-   "facts": {
-    "name": "Gillis",
-    "booked": false,
-    "born": "2020",
-    "approxAge": null,
-    "sex": "hane",
-    "coat": "brun tigrerad och vit",
-    "longHair": null,
-    "temperament": [],
-    "trustsPeople": null,
-    "goodWithKids": "ja",
-    "goodWithDogs": null,
-    "otherCats": "måste ha kompis",
-    "adoptTogetherWith": [
-     "Blue Ivy"
-    ],
-    "indoorOutdoor": null,
-    "health": [],
-    "specialNeeds": false,
-    "diet": null,
-    "homeWanted": "Ett hem tillsammans med Blue Ivy, där de får vara tillsammans.",
-    "background": "Kom från en liten koloni på Gålö och bodde tidigare med Blue Ivy i ett hem, men kom tillbaka till Katthemmet när matten fick allergi.",
-    "bio": "Jag och Blåsan är ett par, så ni får ta oss båda. Jag är snäll och passar bra i barnfamilj, men jag är lite försiktig tills jag har bestämt mig. 🐾",
-    "summary": "Snäll brun tigrerad hankatt från Gålö som vill flytta tillsammans med Blue Ivy."
    }
   },
   {
@@ -1680,55 +1682,6 @@
     "background": "Kom från ett vanvårdshem i Sala och återkom till Katthemmet 2026 efter en tid hos en familj med barn.",
     "bio": "Kli och klappar? Ja tack! Men ge mig lugn och ro, inga barn och tid att lita på dig, så blir jag en kärleksboll.",
     "summary": "Gosig svartsköldpadda som vill ha ett lugnt hem utan barn och tid att bli trygg."
-   }
-  },
-  {
-   "name": "Luddie",
-   "details": "Honkatt, 2 år, Katthem, Specialbehov, Passar i barnfamilj",
-   "images": [
-    "https://www.katthemmet.nu/upl/images/1302999/luddie1-red.jpg?t=846354540",
-    "https://www.katthemmet.nu/upl/images/1303002/luddie4-red.jpg?t=846354540",
-    "https://www.katthemmet.nu/upl/images/1303001/luddie3-red.jpg?t=846354540",
-    "https://www.katthemmet.nu/upl/images/1303000/luddie2-red.jpg?t=846354540"
-   ],
-   "link": "https://www.katthemmet.nu/katter/katthem/luddie",
-   "source": "Katthemmet",
-   "age": "2 år",
-   "gender": "Honkatt",
-   "place": "Stockholms Katthem, katthemmet i Stockholm",
-   "description": "LUDDIE är en svartsköldpadda och vit honkatt född ca okt 2024.\nLuddie bodde tidigare som stallkatt nere i Skåne men skulle skjutas av gårdsägarna då de blivit \"för många\" katter. En person räddade henne där ifrån men hen hade inte råd med vården och vi fick ta över ägandeskapet.\nFd akutmatte berättar:\nLuddie är en väldigt charmig katt med personlighet bra mycket större än sin lilla kroppshydda. Trots en tuff start i livet är hon nyfiken, tillgiven och lekfull. Hon vill busa med allt och alla. Vi leker ofta kurragömma, tafatt och \"chicken race\". Ibland leker hon så vilt att hon måste hämta andan en stund efteråt. Men hon tycker det är onödigt att ta sin astmamedicin. Hon inspekterar närgånget både rensning av lådan och när hantverkare fixar elementet. Är ingen lekkamrat tillgänglig hämtar hon själv favoritleksaken i lådan, jagar bollar eller försöker helt sonika fånga sin korta svans. Hon visar tydligt tillgivenhet genom \"glädjeskak\" på svansen, att vara nära och gosa. När hon vill gosa sträcker hon sig upp mot knät tills man lyfter upp henne och då kurar hon ihop sig på armen och kattpussar en under högljutt spinnande. Hon är sällan missnöjd men blir hon sur (tex om man tvingar i henne medicin) kan hon ge riktigt \"stinkey eye\" - det går över rätt fort. Hon tycker väldigt mycket om att titta på Luffarlasse på TV och på grannkatterna genom fönstret, så vi tror att hon kan trivas med annat kattsällskap. Hon funkar bra med barn.\nÄr du intresserad av att adoptera katt? Boka en tid för besök på Katthemmet.",
-   "lat": 59.294,
-   "lon": 18.085,
-   "facts": {
-    "name": "Luddie",
-    "booked": false,
-    "born": "2024-10",
-    "approxAge": null,
-    "sex": "hona",
-    "coat": "svartsköldpadda och vit",
-    "longHair": null,
-    "temperament": [
-     "kelen",
-     "social",
-     "lekfull",
-     "nyfiken",
-     "energisk"
-    ],
-    "trustsPeople": "ja",
-    "goodWithKids": "ja",
-    "goodWithDogs": null,
-    "otherCats": "ok",
-    "adoptTogetherWith": [],
-    "indoorOutdoor": null,
-    "health": [
-     "astma, behöver medicin som hon inte gillar att ta"
-    ],
-    "specialNeeds": true,
-    "diet": null,
-    "homeWanted": "En barnfamilj passar henne bra.",
-    "background": "Räddades från en skånsk gård där hon skulle avlivas. Hon togs om hand av en privatperson som inte hade råd med vården, och Katthemmet tog över ägandet.",
-    "bio": "Liten kropp, stor personlighet. Jag busar tills jag måste hämta andan och gosar när du lyfter mig.",
-    "summary": "Pigg svart-vit lekskrutt med stor personlighet och astma, passar barnfamilj."
    }
   },
   {
