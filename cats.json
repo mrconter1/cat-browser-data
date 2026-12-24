@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:16:27+00:00",
+ "updated": "2026-12-24T10:23:14+00:00",
  "model": "anthropic/claude-haiku-5.5",
  "cats": [
   {
@@ -4781,7 +4781,7 @@
    "age": "1 år",
    "gender": "Hona",
    "place": "Solgläntan, Vallentuna",
-   "description": "Född ca 2025\n\nInnekatt (eventuellt utekatt när hon är tryggare)\n\nSönja kom till oss ihop med sina två ungar Söbina och Sömira, samt 7 andra katter.\n\nDe hade levt utomhus på landet när en boende i området bestämde sig för att hjälpa dem.\n\nSöbina och Sömira är mer sociala och nyfikna, medan mamma Sönja är mer försiktig och ofta gömmer sig.\n\nI dagsläget går det att klappa henne försiktigt korta stunder och hon tar gärna emot favoritgodiset.\n\nHon söker därför ett hem med tid och tålamod att fortsätta socialisera henne, hon vill nog gärna bo med en annan katt som kan visa henne att det inte är så farligt.\n\nVi tror inte att hon vill bo med hundar eller barn under 10 år.\n\nHar du ett passande hem för Sönja får du gärna skicka in en intresseanmälan!",
+   "description": "Född ca 2025\n\nInnekatt (eventuellt utekatt när hon är tryggare)\n\nSönja kom till oss ihop med sina två ungar Söbina och Sömira, samt 7 andra katter.\n\nDe hade levt utomhus på landet när en boende i området bestämde sig för att hjälpa dem.\n\nI dagsläget går det att klappa henne försiktigt korta stunder och hon tar gärna emot favoritgodiset. Och kommer fram när det är matdags.\n\nHon söker därför ett hem med tid och tålamod att fortsätta socialisera henne.\n\nHär på katthemmet har hon kommit bra överens med andra katter men det är inget krav att hon måste bo med annan katt.\n\nVi tror inte att hon vill bo med hundar eller barn under 10 år.\n\nHar du ett passande hem för Sönja får du gärna skicka in en intresseanmälan!",
    "lat": 59.534,
    "lon": 18.078,
    "facts": {
@@ -4793,21 +4793,22 @@
     "coat": null,
     "longHair": null,
     "temperament": [
-     "blyg"
+     "blyg",
+     "matglad"
     ],
     "trustsPeople": "med tid",
     "goodWithKids": "äldre barn",
     "goodWithDogs": "nej",
-    "otherCats": "gärna kompis",
+    "otherCats": "ok",
     "adoptTogetherWith": [],
     "indoorOutdoor": "inne först, sen ute",
     "health": [],
     "specialNeeds": false,
     "diet": null,
-    "homeWanted": "Ett hem med tid och tålamod att fortsätta socialisera henne, helst med en lugn katt och utan hundar eller barn under 10 år.",
-    "background": "Levde utomhus på landet tillsammans med sina ungar och sju andra katter innan hon togs in av en boende i området.",
-    "bio": "Jag är lite skygg och gömmer mig gärna, men ge mig tid och favoritgodis så kanske jag visar mig. 🙈",
-    "summary": "Försiktig mamma som behöver tid, tålamod och helst en lugn kompis"
+    "homeWanted": "Ett hem med tid och tålamod att fortsätta socialisera henne.",
+    "background": "Kom från landet tillsammans med sina två ungar och sju andra katter, efter att en boende i området hjälpt dem.",
+    "bio": "Jag är lite blyg med nya människor, men ge mig tid och godis så kanske vi blir bästisar.",
+    "summary": "Blyg mamma som behöver tid och tålamod, men kommer fram för mat och godis."
    }
   },
   {
