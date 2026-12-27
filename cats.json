@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T15:14:15+00:00",
+ "updated": "2026-12-27T18:13:25+00:00",
  "model": "anthropic/claude-haiku-5.5",
  "cats": [
   {
@@ -174,50 +174,6 @@
    }
   },
   {
-   "name": "Atle",
-   "details": "Hankatt, 4 år, Katthem, Specialbehov, Passar i barnfamilj",
-   "images": [
-    "https://www.katthemmet.nu/upl/images/1338782/atle-3-red.jpg?t=850924020",
-    "https://www.katthemmet.nu/upl/images/1338783/atle-8-red.jpg?t=850924020"
-   ],
-   "link": "https://www.katthemmet.nu/katter/katthem/atle",
-   "source": "Katthemmet",
-   "age": "4 år",
-   "gender": "Hankatt",
-   "place": "Stockholms Katthem, katthemmet i Stockholm",
-   "description": "ATLE är en gråtabby hankatt född ca 2022.\nHan kom till Katthemmet tillsammans med många andra katter från ett misärhem där katterna förökade sig okontrollerat.\nAtle är en väldigt lekfull och aktiv kille som behöver mycket stimulans! Han är också riktigt gosig, men bara på sina villkor. Tiden i misärhemmet har gjort honom lite vaksam och han vill inte tappa kontrollen i form av att tex bli fasthållen.\nHan leker rätt så hårdhänt så om han ska bo med andra katter måste det vara likasinnade, lekfulla katter med lite \"skinn på nosen\". Men vi tror också att han kan fungera som ensamkatt. Han ska dock inte bo i ett för litet hem och vill inte vara ensam hemma långa dagar utan han behöver mycket sällskap. Han bör nog inte bo med småbarn, men äldre, kattvana barn går säkert bra.\nÄr du intresserad av att adoptera katt? Boka en tid för besök på Katthemmet.",
-   "lat": 59.294,
-   "lon": 18.085,
-   "facts": {
-    "name": "Atle",
-    "booked": false,
-    "born": "2022",
-    "approxAge": null,
-    "sex": "hane",
-    "coat": "gråtabby",
-    "longHair": null,
-    "temperament": [
-     "lekfull",
-     "energisk",
-     "kelen",
-     "bestämd"
-    ],
-    "trustsPeople": null,
-    "goodWithKids": "äldre barn",
-    "goodWithDogs": null,
-    "otherCats": "ok",
-    "adoptTogetherWith": [],
-    "indoorOutdoor": null,
-    "health": [],
-    "specialNeeds": true,
-    "diet": null,
-    "homeWanted": "Ett hem som inte är för litet, med mycket sällskap och utan småbarn.",
-    "background": "Kom från ett misärhem där katterna förökade sig okontrollerat, via Katthemmet.",
-    "bio": "Lekfull kille som behöver mycket stimulans och sällskap. Gosig, men på mina villkor, tack.",
-    "summary": "Lekfull gråtabby som kräver mycket lek och sällskap, gosig på egna villkor."
-   }
-  },
-  {
    "name": "Kimi",
    "details": "Honkatt, 2 år, Akuthem, Passar i barnfamilj",
    "images": [
@@ -261,49 +217,6 @@
     "background": "Kom till Katthemmet tillsammans med brodern Cana när matte riskerade att bli hemlös.",
     "bio": "Lugn, kärleksfull och bestämd. Jag vet precis hur jag charmar dig, och soffan är min. 🐾",
     "summary": "Lugn, kärleksfull svartvit hona som vill sova bredvid dig, helst tillsammans med Cana."
-   }
-  },
-  {
-   "name": "Marge",
-   "details": "Honkatt, 6 år, Katthem, Specialbehov",
-   "images": [
-    "https://www.katthemmet.nu/upl/images/1337633/marge-12-red.jpg?t=850058160",
-    "https://www.katthemmet.nu/upl/images/1337632/marge-8-red.jpg?t=850058160",
-    "https://www.katthemmet.nu/upl/images/1337631/marge-1-red.jpg?t=850058160"
-   ],
-   "link": "https://www.katthemmet.nu/katter/katthem/marge",
-   "source": "Katthemmet",
-   "age": "6 år",
-   "gender": "Honkatt",
-   "place": "Stockholms Katthem, katthemmet i Stockholm",
-   "description": "MARGE är en grå/vit honkatt född ca 2020.\nHon kom till Katthemmet tillsammans med vad som troligen är hennes kattungar Waffle , Ruby och Hayden via Adelsö katthjälp då de levde hemlösa på Färingsö. De hittade Marges ägare som dock inte ville ha tillbaka henne.\nMarge är en gosig om än något harig tjej. Hon älskar att bli kliad under hakan men blir lite rädd för snabba rörelser.\nHon söker ett lugnt hem utan barn, som ensamkatt, där hon får massor av kärlek.\nÄr du intresserad av att adoptera katt? Boka en tid för besök på Katthemmet.",
-   "lat": 59.294,
-   "lon": 18.085,
-   "facts": {
-    "name": "Marge",
-    "booked": false,
-    "born": "2020",
-    "approxAge": null,
-    "sex": "hona",
-    "coat": "grå/vit",
-    "longHair": null,
-    "temperament": [
-     "kelen",
-     "rädd"
-    ],
-    "trustsPeople": null,
-    "goodWithKids": "nej",
-    "goodWithDogs": null,
-    "otherCats": "ensamkatt",
-    "adoptTogetherWith": [],
-    "indoorOutdoor": null,
-    "health": [],
-    "specialNeeds": true,
-    "diet": null,
-    "homeWanted": "Ett lugnt hem utan barn, som ensamkatt, där hon får massor av kärlek.",
-    "background": "Kom till Katthemmet tillsammans med troliga kattungar från Färingsö via Adelsö katthjälp; hennes ägare ville inte ha tillbaka henne.",
-    "bio": "Gosig dam, lite harig i stilen. Klia mig under hakan, rör dig lugnt så smälter jag.",
-    "summary": "Gosig grå-vit dam som älskar hakkliar och vill ha ett lugnt hem utan barn."
    }
   },
   {
@@ -482,50 +395,6 @@
     "background": "Kom från en stor kattkoloni i Frögärde, där hon levde hemlös tillsammans med andra katter.",
     "bio": "Var först lite rädd och klöskarp, men nu mest kelig och jamsig. Borstning och snörelek är bäst!",
     "summary": "Kelig, jamsig gråsköldpaddstabby som älskar lek och gärna klöser på dörrkarmar."
-   }
-  },
-  {
-   "name": "Arian",
-   "details": "Hankatt, 3 år, Katthem, Specialbehov, Vill ha kompis",
-   "images": [
-    "https://www.katthemmet.nu/upl/images/1336974/arian-8-red.jpg?t=849630420",
-    "https://www.katthemmet.nu/upl/images/1336973/arian-6-red.jpg?t=849630420",
-    "https://www.katthemmet.nu/upl/images/1336972/arian-3-red.jpg?t=849630420",
-    "https://www.katthemmet.nu/upl/images/1338821/liam-arian-red-liten.jpg?t=850992540"
-   ],
-   "link": "https://www.katthemmet.nu/katter/katthem/arian",
-   "source": "Katthemmet",
-   "age": "3 år",
-   "gender": "Hankatt",
-   "place": "Stockholms Katthem, katthemmet i Stockholm",
-   "description": "ARIAN är en svart hankatt född ca 2023.\nHan kom till Katthemmet tillsammans med många andra katter från ett misärhem där katterna förökade sig okontrollerat och inte togs om hand.\nArian är en blyg kille som ofta ligger och gömmer sig i en igloo. Sätter man sig på jämnhöjd med honom och blinkar så blinkar han tillbaka. Om han sedan får lukta på ett finger så får man sedan försiktigt stryka honom över kinden.\nHan behöver få komma till ett hem som har mycket tid att ägna honom och som förstår att det kommer ta lite tid innan han inser fullt ut att vissa människor faktiskt går att lita på. Och att det är mysigt med gos! I och med att han är försiktigt och lite rädd passar han inte i en barnfamilj.\nÄr du intresserad av att adoptera katt? Boka en tid för besök på Katthemmet.",
-   "lat": 59.294,
-   "lon": 18.085,
-   "facts": {
-    "name": "Arian",
-    "booked": false,
-    "born": "2023",
-    "approxAge": null,
-    "sex": "hane",
-    "coat": "svart",
-    "longHair": null,
-    "temperament": [
-     "blyg",
-     "rädd"
-    ],
-    "trustsPeople": "med tid",
-    "goodWithKids": "nej",
-    "goodWithDogs": null,
-    "otherCats": "gärna kompis",
-    "adoptTogetherWith": [],
-    "indoorOutdoor": null,
-    "health": [],
-    "specialNeeds": true,
-    "diet": null,
-    "homeWanted": "Ett hem med gott om tid och tålamod, där man förstår att det tar tid innan han litar på folk.",
-    "background": "Kom från ett misärhem där katterna förökade sig okontrollerat.",
-    "bio": "Jag är lite blyg och gömmer mig i min igloo. Blinka åt mig, så blinkar jag tillbaka. Ge mig tid, så blir jag mysig!",
-    "summary": "Blyg svart kille som behöver tid, tålamod och gärna en kompis innan han litar på dig."
    }
   },
   {
