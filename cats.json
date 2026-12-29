@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:13:28+00:00",
+ "updated": "2026-12-29T12:13:21+00:00",
  "model": "anthropic/claude-haiku-5.5",
  "cats": [
   {
@@ -171,98 +171,6 @@
     "background": "Kom till Katthemmet tillsammans med flera andra katter från ett hem där katterna förökat sig okontrollerat.",
     "bio": "Lite skygg med människor, men med kattvänner är jag ganska social. Ge mig tid!",
     "summary": "Blyg svartvit honkatt som söker lugnt hem och en snäll kattkompis."
-   }
-  },
-  {
-   "name": "Kimi",
-   "details": "Honkatt, 2 år, Akuthem, Passar i barnfamilj",
-   "images": [
-    "https://www.katthemmet.nu/upl/images/1337154/kimi1-red1.jpg?t=849960120",
-    "https://www.katthemmet.nu/upl/images/1337153/kimi1.jpg?t=849960120",
-    "https://www.katthemmet.nu/upl/images/1337155/kimi2-red.jpg?t=849960120"
-   ],
-   "link": "https://www.katthemmet.nu/katter/akuthem/kimi",
-   "source": "Katthemmet",
-   "age": "2 år",
-   "gender": "Honkatt",
-   "place": "Stockholms Katthem, akuthem",
-   "description": "KIMI är en svart och vit honkatt född 2024-05-04.\nHon kom till Katthemmet tillsammans med brorsan Cana då matte riskerade att bli hemlös.\nAkuthusse berättar; Kimi uppskattar närhet och god. Hon en är lugn, kärleksfull och bestämd katt som vet hur hon ska charma en. Hon gillar att sova bredvid en på soffan och i sängen.\nCan och Kimi söker nu ett kärleksfullt hem. Vi tror dom kan trivas i ett hem utan men också med barn.\nVill du erbjuda Cana och Kimi deras för-alltid-hem? Mejla oss på info@katthemmet.nu så förmedlar vi kontakten med akuthemmet.",
-   "lat": 59.4,
-   "lon": 17.95,
-   "facts": {
-    "name": "Kimi",
-    "booked": false,
-    "born": "2024-05-04",
-    "approxAge": null,
-    "sex": "hona",
-    "coat": "svart och vit",
-    "longHair": null,
-    "temperament": [
-     "kelen",
-     "lugn",
-     "bestämd"
-    ],
-    "trustsPeople": null,
-    "goodWithKids": "ja",
-    "goodWithDogs": null,
-    "otherCats": "måste ha kompis",
-    "adoptTogetherWith": [
-     "Cana"
-    ],
-    "indoorOutdoor": null,
-    "health": [],
-    "specialNeeds": false,
-    "diet": null,
-    "homeWanted": "Ett kärleksfullt hem, med eller utan barn.",
-    "background": "Kom till Katthemmet tillsammans med brodern Cana när matte riskerade att bli hemlös.",
-    "bio": "Lugn, kärleksfull och bestämd. Jag vet precis hur jag charmar dig, och soffan är min. 🐾",
-    "summary": "Lugn, kärleksfull svartvit hona som vill sova bredvid dig, helst tillsammans med Cana."
-   }
-  },
-  {
-   "name": "Cana",
-   "details": "Hankatt, 2 år, Akuthem, Passar i barnfamilj",
-   "images": [
-    "https://www.katthemmet.nu/upl/images/1337151/cana2.jpg?t=849960120",
-    "https://www.katthemmet.nu/upl/images/1337152/cana3-red.jpg?t=849960120",
-    "https://www.katthemmet.nu/upl/images/1337150/cana1.jpg?t=849960120"
-   ],
-   "link": "https://www.katthemmet.nu/katter/akuthem/cana",
-   "source": "Katthemmet",
-   "age": "2 år",
-   "gender": "Hankatt",
-   "place": "Stockholms Katthem, akuthem",
-   "description": "CANA är en svart och vit semilånghårig hankatt född 2024-05-04.\nHan kom till Katthemmet tillsammans med Kimi som omplacering då ägaren riskerade att bli hemlös.\nAkuthusse berättar; Cana är en lugn kille med fluffig päls som gillar att bli kliad på magen. Han tycker om sällskap och att vara med där det händer. När han inte ligger och vilar nånstans där det är mjukt eller i en kartong sitter han gärna i ett fönster och spanar ut.\nCana & Kimi söker nu ett kärleksfullt hem. Dom kan nog trivas i en barnfamilj men också i ett lugnare hem.\nVill du erbjuda Cana och Kimi deras för-alltid-hem? Mejla oss på info@katthemmet.nu så förmedlar vi kontakten med akuthemmet.",
-   "lat": 59.4,
-   "lon": 17.95,
-   "facts": {
-    "name": "Cana",
-    "booked": false,
-    "born": "2024-05-04",
-    "approxAge": null,
-    "sex": "hane",
-    "coat": "svart och vit, fluffig semilånghårig päls",
-    "longHair": true,
-    "temperament": [
-     "lugn",
-     "social",
-     "kelen"
-    ],
-    "trustsPeople": null,
-    "goodWithKids": "ja",
-    "goodWithDogs": null,
-    "otherCats": "måste ha kompis",
-    "adoptTogetherWith": [
-     "Kimi"
-    ],
-    "indoorOutdoor": null,
-    "health": [],
-    "specialNeeds": false,
-    "diet": null,
-    "homeWanted": "Ett kärleksfullt hem, gärna en barnfamilj men även ett lugnare hem.",
-    "background": "Kom till Katthemmet tillsammans med Kimi när ägaren riskerade att bli hemlös.",
-    "bio": "Lugn kille med fluffig päls som älskar magkliar. Jag spanar gärna ut genom fönstret med dig.",
-    "summary": "Lugn, kelen svartvit kille som vill ha sällskap, helst tillsammans med Kimi."
    }
   },
   {
