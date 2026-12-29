@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T15:37:02+00:00",
+ "updated": "2026-12-29T18:13:27+00:00",
  "model": "anthropic/claude-haiku-5.5",
  "cats": [
   {
@@ -938,7 +938,7 @@
    "age": "2 år",
    "gender": "Hankatt",
    "place": "Stockholms Katthem, katthemmet i Stockholm",
-   "description": "ASAF är en svart hankatt född ca 2024.\nHan kom till Katthemmet tillsammans med många andra katter från ett vanvårdshem där katterna förökade sig okontrollerat och inte togs om hand. Asaf fick ett hem i Oktober 2026 men kom tillbaka till oss bara ett par veckor senare då hemmets andra katt inte ville acceptera honom.\nAsafs tid i vanvårdshemmet har satt sina spår och än så länge är han mycket försiktig. Han är dock lugn och vi ser hur han hela tiden blir mer och mer modig. Nu för tiden är han även mycket lekfull!\nHan söker ett hem tillsammans med sin bästis Arrak. Killarna bör inte bo med barn då de behöver ett rätt så lugnt hem.\nÄr du intresserad av att adoptera katt? Boka en tid för besök på Katthemmet.",
+   "description": "ASAF är en svart hankatt född ca 2024.\nHan kom till Katthemmet tillsammans med många andra katter från ett vanvårdshem där katterna förökade sig okontrollerat och inte togs om hand. Asaf fick ett hem i Oktober 2026 men kom tillbaka till oss bara ett par veckor senare då hemmets andra katt inte ville acceptera honom.\nAsafs skyggisfadder berättar\nAsaf är en väldigt snäll och lugn kille. När han hör att någon kommer, kommer han alltid fram. Han äter gärna ur handen. Det kan ta lite tid, men när han väl litar på dig är han väldigt gosig. Han älskar att bli kliad under hakan – det är en riktig favorit! Då slappnar han verkligen av. Han gillar att leka med bollar och ibland med fjädervippor, men den han allra helst leker med är Arrak. Han har hittat en riktig bästa vän i honom. Asaf tycker även om att gosa och sova tillsammans med sin vän.\nHan söker ett hem tillsammans med sin bästis Arrak. Killarna bör inte bo med barn då de behöver ett rätt så lugnt hem.\nÄr du intresserad av att adoptera katt? Boka en tid för besök på Katthemmet.",
    "lat": 59.294,
    "lon": 18.085,
    "facts": {
@@ -950,7 +950,8 @@
     "coat": "svart",
     "longHair": null,
     "temperament": [
-     "blyg",
+     "kelen",
+     "social",
      "lugn",
      "lekfull"
     ],
@@ -962,13 +963,13 @@
      "Arrak"
     ],
     "indoorOutdoor": null,
-    "health": [],
+    "health": null,
     "specialNeeds": true,
     "diet": null,
-    "homeWanted": "Ett lugnt hem utan barn, tillsammans med sin bästis Arrak.",
-    "background": "Kom från ett vanvårdshem där katterna förökade sig okontrollerat.",
-    "bio": "Jag är lite försiktig än, men blir modigare för varje dag. Min bästis Arrak får gärna följa med 🐾",
-    "summary": "Svart, försiktig men blir modigare, lekfull. Söker lugnt hem med bästisen Arrak."
+    "homeWanted": "Ett rätt så lugnt hem utan barn, tillsammans med sin bästis Arrak.",
+    "background": "Kom från ett vanvårdshem där katterna förökade sig okontrollerat; återlämnades efter ett par veckor i ett tidigare hem.",
+    "bio": "Lugn kille som smälter när någon kliar under hakan. Ta det lugnt, så blir jag din gosekatt.",
+    "summary": "Snäll, lugn svart kille som söker ett lugnt hem tillsammans med bästisen Arrak."
    }
   },
   {
@@ -1204,7 +1205,7 @@
    "age": "6 år",
    "gender": "Hankatt",
    "place": "Stockholms Katthem, katthemmet i Stockholm",
-   "description": "PELÉ är en svart och vit hankatt, född ca 2020.\nHan kom till Katthemmet tillsammans med Findius , Kara 2 och Furrev efter att ha levt hemlösa vid en gård bakom Ikea i Malmö.\nPelé är en matglad kille som gillar att sola vid fönstret. Han håller sig gärna på lite höjd för att spana och där han känner att han kan sova tryggt. Han litar inte helt på oss människor ännu, så det kommer att krävas tid och tålamod för att han ska blomma ut, men vägen till hans hjärta är absolut mat. De han känner och litar på vågar han dock försiktigt gosa med.\nPelé vill komma till ett hem utan barn, med eller utan kattkompis.\nÄr du intresserad av att adoptera katt? Boka en tid för besök på Katthemmet.",
+   "description": "PELÉ är en svart och vit hankatt, född ca 2020.\nHan kom till Katthemmet tillsammans med Findius , Kara 2 och Furrev efter att ha levt hemlösa vid en gård bakom Ikea i Malmö.\nPelés skyggisfadder berättar\nPelé är en alldeles särskild katt. Han kan bli rädd för snabba rörelser, men han lugnar sig snabbt när man pratar mjukt och lugnt med honom. Han älskar verkligen när man pratar med honom! Då svarar han med långa blinkningar. Han är ännu inte helt bekväm med händer, men han tycker om att vara nära. En gång när jag tränade med honom på att vänja sig vid händer, lade sin lilla tass mot min hand och somnade sedan. Det var ett väldigt fint ögonblick. När Pelé väl börjar lita på någon vill han gärna vara i närheten. Det tog lite tid, men nu leker han gärna! Bollar är favoritleksaken, men han tycker också om fjädervippor, så länge man inte rör dem för snabbt. Pelé är alltid snäll, han fräser inte, men om han blir rädd eller obekväm kan han slå till lite försiktigt med tassen, dock aldrig med klorna. Det är ganska lätt att läsa hans signaler och förstå när det är dags att ge honom en paus. Om man är försiktig och låter honom ta saker i sin egen takt kan man få klappa honom lite. Pelé är en riktig liten matälskare, när man har mat med sig vågar han komma närmare och närmare! Han är en väldigt känslig men otroligt snäll liten kille.\nPelé vill komma till ett hem utan barn, med eller utan kattkompis.\nÄr du intresserad av att adoptera katt? Boka en tid för besök på Katthemmet.",
    "lat": 59.294,
    "lon": 18.085,
    "facts": {
@@ -1216,8 +1217,10 @@
     "coat": "svart och vit",
     "longHair": null,
     "temperament": [
-     "matglad",
-     "blyg"
+     "kelen",
+     "lekfull",
+     "rädd",
+     "matglad"
     ],
     "trustsPeople": "med tid",
     "goodWithKids": "nej",
@@ -1229,9 +1232,9 @@
     "specialNeeds": true,
     "diet": null,
     "homeWanted": "Ett hem utan barn, med eller utan kattkompis.",
-    "background": "Levde hemlös vid en gård bakom Ikea i Malmö innan han kom till Katthemmet.",
-    "bio": "Mat är vägen till mitt hjärta, men gos tar tid. Barn? Nej tack, jag vill ha lugn och ro.",
-    "summary": "Matglad svartvit hankatt som behöver tid och tålamod innan han litar på dig."
+    "background": "Levde hemlös vid en gård bakom Ikea i Malmö och kom till Katthemmet tillsammans med Findius, Kara 2 och Furrev.",
+    "bio": "Jag är en snäll men lite känslig kille. Ge mig tid, mjuka ord och något gott att äta, så smälter jag.",
+    "summary": "Snäll men känslig svartvit kille som behöver tid, mjuka ord och ett hem utan barn."
    }
   },
   {
