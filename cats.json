@@ -1,43 +1,51 @@
 {
- "updated": "2026-12-29T06:13:29+00:00",
+ "updated": "2026-12-29T09:13:28+00:00",
  "model": "anthropic/claude-haiku-5.5",
  "cats": [
   {
    "name": "Malena 2",
    "details": "Honkatt, 2 år, Akuthem, Specialbehov",
    "images": [
-    "https://www.katthemmet.nu/upl/images/1338829/malena3-red3.jpg?t=851082480"
+    "https://www.katthemmet.nu/upl/images/1338829/malena3-red3.jpg?t=851082480",
+    "https://www.katthemmet.nu/upl/images/1338828/malena1-red.jpg?t=851082480",
+    "https://www.katthemmet.nu/upl/images/1338831/malena6-red.jpg?t=851082480",
+    "https://www.katthemmet.nu/upl/images/1338830/malena4-red.jpg?t=851082480"
    ],
    "link": "https://www.katthemmet.nu/katter/akuthem/malena-2",
    "source": "Katthemmet",
    "age": "2 år",
    "gender": "Honkatt",
    "place": "Stockholms Katthem, akuthem",
-   "description": "",
+   "description": "MALENA 2 är en brunmaskad perser född i maj 2024.\nHon kom till Katthemmet efter att hon hittats utomhus av en privatperson. De hittade hennes ägare som i sin tur inte ville ha tillbaka henne och då kom hon till oss.\nAkutmatte berättar\nMalena har visat sig vara världens underbaraste katt. Hon var väldigt försiktig och tillbakadragen till en början hos mig. Men plötsligt efter fyra dagar hoppade hon upp i sängen och visade hur kelig hon är. Jag har aldrig varit med om någon så kärleksfull katt.\nOm hon får som hon vill ligger hon i knät och blir klappad hela dagen, vilket hon älskar. Avbrott vill hon ha för lek med bollar, vippor och annat som kan jagas ett par gånger om dagen.\nHon vill inte vara ensam långa stunder utan behöver mycket sällskap och är nästan hela tiden där jag är. Hon är ganska lättskrämd så de gånger jag fått besök har hon hållit sig gömd hela tiden och kommit fram först när de gått. Hon bör därför vara i ett lugnt hem utan barn hos någon som är hemma mycket.\nVi tror att Malena kan passa både som ensamkatt, men också med en snäll kattkompis.",
    "lat": 59.4,
    "lon": 17.95,
    "facts": {
     "name": "Malena",
     "booked": false,
-    "born": null,
-    "approxAge": "ca 2 år",
+    "born": "2024-05",
+    "approxAge": null,
     "sex": "hona",
-    "coat": null,
-    "longHair": null,
-    "temperament": [],
-    "trustsPeople": null,
-    "goodWithKids": null,
+    "coat": "brunmaskad",
+    "longHair": true,
+    "temperament": [
+     "kelen",
+     "lekfull",
+     "blyg",
+     "rädd"
+    ],
+    "trustsPeople": "med tid",
+    "goodWithKids": "nej",
     "goodWithDogs": null,
-    "otherCats": null,
+    "otherCats": "ok",
     "adoptTogetherWith": [],
     "indoorOutdoor": null,
     "health": [],
     "specialNeeds": true,
     "diet": null,
-    "homeWanted": null,
-    "background": "Kommer från ett akuthem.",
-    "bio": "Två år och lite extra omtanke behövs, men det tar jag gärna emot. Hör av dig!",
-    "summary": "Tvåårig hona med specialbehov från akuthemmet, mer om henne vid förfrågan."
+    "homeWanted": "Ett lugnt hem utan barn, hos någon som är hemma mycket.",
+    "background": "Hittades utomhus av en privatperson, och hennes ägare ville inte ha tillbaka henne.",
+    "bio": "Lite skraj för främlingar, men när jag litar på dig vill jag ligga i knät hela dagen.",
+    "summary": "Kelig brunmaskad perser som är lättskrämd men älskar knä och lek."
    }
   },
   {
@@ -349,26 +357,32 @@
    "name": "Hevea",
    "details": "Honkatt, 4 år, Katthem, Vill ha kompis",
    "images": [
-    "https://www.katthemmet.nu/upl/images/1339489/hevea-6-red.jpg?t=851280000"
+    "https://www.katthemmet.nu/upl/images/1339489/hevea-6-red.jpg?t=851280000",
+    "https://www.katthemmet.nu/upl/images/1339488/hevea-5-red.jpg?t=851280000",
+    "https://www.katthemmet.nu/upl/images/1336979/hevea-10-red.jpg?t=849631260"
    ],
    "link": "https://www.katthemmet.nu/katter/katthem/hevea",
    "source": "Katthemmet",
    "age": "4 år",
    "gender": "Honkatt",
    "place": "Stockholms Katthem, katthemmet i Stockholm",
-   "description": "",
+   "description": "HEVEA är en gråsköldpaddstabby och vit, semilånghårig honkatt född ca 2022.\nHon kom till Katthemmet tillsammans med många andra katter (bland andra Camelina ) efter att de levt hemlösa, tillsammans i en stor kattkoloni i Frögärde.\nFd akutmatte berättar\nHevea var den lite mer rädda tjejen som kunde klösa till men som öppnade sitt hjärta snabbare än väntat. Hon älskar numera att bli klappad och jamar flitigt. Hon vill gärna bli borstad och leker mer än gärna med både leksaker, snören och Camelina.\nSom den nyfikna själen hon blivit, så klöser hon gärna på nästan allt. Det är dörrar, fönsterkarmar, dörrkarmar och tapeter som ska testas. Vi lyckades till slut klippa hennes klor, inget hit men fungerar.",
    "lat": 59.294,
    "lon": 18.085,
    "facts": {
     "name": "Hevea",
     "booked": false,
-    "born": null,
-    "approxAge": "ca 4 år",
+    "born": "2022",
+    "approxAge": null,
     "sex": "hona",
-    "coat": null,
-    "longHair": null,
-    "temperament": [],
-    "trustsPeople": null,
+    "coat": "gråsköldpaddstabby och vit",
+    "longHair": true,
+    "temperament": [
+     "kelen",
+     "lekfull",
+     "nyfiken"
+    ],
+    "trustsPeople": "ja",
     "goodWithKids": null,
     "goodWithDogs": null,
     "otherCats": "gärna kompis",
@@ -378,9 +392,9 @@
     "specialNeeds": false,
     "diet": null,
     "homeWanted": null,
-    "background": "Kommer från Katthemmet.",
-    "bio": "Jag är fyra år och vill ha en kompis att dela livet med. Hör av dig om du har plats för två!",
-    "summary": "Hevea, 4 år, söker en kompis att dela livet med."
+    "background": "Kom från en stor kattkoloni i Frögärde, där hon levde hemlös tillsammans med andra katter.",
+    "bio": "Var först lite rädd och klöskarp, men nu mest kelig och jamsig. Borstning och snörelek är bäst!",
+    "summary": "Kelig, jamsig gråsköldpaddstabby som älskar lek och gärna klöser på dörrkarmar."
    }
   },
   {
@@ -1537,6 +1551,55 @@
     "background": "Kom från ett katthem i Brasilien med sin matte till Sverige. Efter att mattes död kom hon till Katthemmet tillsammans med Thomas 2.",
     "bio": "Jag spinner högt och pratar gärna. Vill helst ligga tätt intill dig, ge mig bara lite tid!",
     "summary": "Social, spinnande 15-åring som vill vara med i vardagen och ligga tätt intill dig."
+   }
+  },
+  {
+   "name": "Doris",
+   "details": "Vuxen, Doris född 2022-08-08, Kön: Hona, Status: Social, Kelen, Kattvan, Päls: Blåsköldpadda, Kattkompis: Nej, vi tror att Doris trivs bäst som ensamkatt",
+   "images": [
+    "https://i0.wp.com/akutgruppen.com/wp-content/uploads/2026/12/Doris-3057-8.jpg?resize=768%2C1024&ssl=1",
+    "https://i0.wp.com/akutgruppen.com/wp-content/uploads/2026/12/Doris-3057-1.jpg?resize=768%2C1024&ssl=1",
+    "https://i0.wp.com/akutgruppen.com/wp-content/uploads/2026/12/Doris-3057-2.jpg?resize=768%2C1024&ssl=1",
+    "https://i0.wp.com/akutgruppen.com/wp-content/uploads/2026/12/Doris-3057-3.jpg?resize=768%2C1024&ssl=1",
+    "https://i0.wp.com/akutgruppen.com/wp-content/uploads/2026/12/Doris-3057-4.jpg?resize=768%2C1024&ssl=1",
+    "https://i0.wp.com/akutgruppen.com/wp-content/uploads/2026/12/Doris-3057-5.jpg?resize=768%2C1024&ssl=1",
+    "https://i0.wp.com/akutgruppen.com/wp-content/uploads/2026/12/Doris-3057-6.jpg?resize=768%2C1024&ssl=1",
+    "https://i0.wp.com/akutgruppen.com/wp-content/uploads/2026/12/Doris-3057-7.jpg?resize=768%2C1024&ssl=1",
+    "https://i0.wp.com/akutgruppen.com/wp-content/uploads/2026/12/Doris-3057-9.jpg?resize=768%2C1024&ssl=1"
+   ],
+   "link": "https://akutgruppen.com/vara-katter/vuxna-katter/doris-3057/",
+   "source": "Akutgruppen",
+   "age": "4 år",
+   "gender": "Hona",
+   "place": "Akutgruppen, jourhem",
+   "description": "Doris född 2022-08-08\nKön: Hona\nStatus: Social, Kelen, Kattvan\nPäls: Blåsköldpadda\nKattungar: Folke , Dagmar\nKattkompis: Nej, vi tror att Doris trivs bäst som ensamkatt\nÖvrigt: –\nAdoptionsvillkor\nIntresseanmälan\nDoris hittades utomhus tillsammans med sina två små ungar. Nu har ungarna fått sina nya hem bokade, och det är äntligen dags för mamma Doris att hitta någon som vill ge henne ett alldeles eget hem att kalla sitt.\nDoris är en otroligt charmig och härlig liten katt som gärna håller sig i närheten av sina människor. Hon vill gärna vara med där det händer och tycker om sällskapet av tvåbenta vänner. En liten lekstund tackar hon inte nej till, även om hon inte är någon större buskatt. Favoriterna är fjädervippan och den lilla bananen med kattmynta i – där har hon sina givna favoriter!\nVi tror att Doris skulle trivas allra bäst som ensam katt i hemmet, där hon får all uppmärksamhet för sig själv. Däremot vill hon gärna ha människor omkring sig som är hemma mycket och kan erbjuda det sällskap, den närhet och den prinsessbehandling som hon så väl förtjänar.\nFinns det dessutom möjlighet till en nätad uteplats eller balkong där hon tryggt kan njuta av frisk luft och spana på omgivningen, vore det ett stort plus!\nNu hoppas vi att någon där ute faller för denna underbara lilla dam. Doris är redo att lämna mammalivet bakom sig och bli någons alldeles egna lilla prinsessa. Är det kanske hos dig hon hör hemma?\nDoris",
+   "lat": 59.334,
+   "lon": 18.063,
+   "facts": {
+    "name": "Doris",
+    "booked": false,
+    "born": "2022-08-08",
+    "approxAge": null,
+    "sex": "hona",
+    "coat": "blåsköldpadda",
+    "longHair": null,
+    "temperament": [
+     "kelen",
+     "social"
+    ],
+    "trustsPeople": "ja",
+    "goodWithKids": null,
+    "goodWithDogs": null,
+    "otherCats": "ensamkatt",
+    "adoptTogetherWith": [],
+    "indoorOutdoor": null,
+    "health": [],
+    "specialNeeds": false,
+    "diet": null,
+    "homeWanted": "Ett eget hem som ensam katt, med människor som är hemma mycket och gärna har nätad uteplats eller balkong.",
+    "background": "Hittades utomhus tillsammans med sina två små ungar.",
+    "bio": "Charmig liten dam som älskar sällskap och prinsessbehandling. Fjädervippan är min grej!",
+    "summary": "Charmig blåsköldpaddsdam som vill ha all uppmärksamhet och ett eget prinsesshem."
    }
   },
   {
