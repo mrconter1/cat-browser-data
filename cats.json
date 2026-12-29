@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:13:21+00:00",
+ "updated": "2026-12-29T15:37:02+00:00",
  "model": "anthropic/claude-haiku-5.5",
  "cats": [
   {
@@ -1954,57 +1954,6 @@
     "background": null,
     "bio": "Stora tassar, stort hjärta och ett kurr som låter som en liten skogsmaskin. Jag söker en snäll, busig kattkompis som kan visa mig hur man gör! 🐾",
     "summary": "Kelen, busig ung hona med stora tassar som behöver kattkompis och hem utan småbarn."
-   }
-  },
-  {
-   "name": "Simba BOKAD",
-   "details": "Vuxen, Simba född 2025-07-01, Kön: Hane, Status: Kelen, Kattvan, Päls: Svarttabby med vitt, Kattkompis: Ja en lekfull kattkompis",
-   "images": [
-    "https://i0.wp.com/akutgruppen.com/wp-content/uploads/2026/09/Simba-3004-1.jpg?resize=768%2C1024&ssl=1",
-    "https://i0.wp.com/akutgruppen.com/wp-content/uploads/2026/09/Simba-3004-11.jpg?resize=768%2C1024&ssl=1",
-    "https://i0.wp.com/akutgruppen.com/wp-content/uploads/2026/09/Simba-3004-10.jpg?resize=764%2C1024&ssl=1",
-    "https://i0.wp.com/akutgruppen.com/wp-content/uploads/2026/09/Simba-3004-9.jpg?resize=790%2C1024&ssl=1",
-    "https://i0.wp.com/akutgruppen.com/wp-content/uploads/2026/09/Simba-3004-8.jpg?resize=800%2C1020&ssl=1",
-    "https://i0.wp.com/akutgruppen.com/wp-content/uploads/2026/09/Simba-3004-7.jpg?resize=793%2C1024&ssl=1",
-    "https://i0.wp.com/akutgruppen.com/wp-content/uploads/2026/09/Simba-3004-6.jpg?resize=644%2C1024&ssl=1",
-    "https://i0.wp.com/akutgruppen.com/wp-content/uploads/2026/09/Simba-3004-5.jpg?resize=800%2C1023&ssl=1",
-    "https://i0.wp.com/akutgruppen.com/wp-content/uploads/2026/09/Simba-3004-4.jpg?resize=800%2C954&ssl=1"
-   ],
-   "link": "https://akutgruppen.com/vara-katter/vuxna-katter/simba-3004/",
-   "source": "Akutgruppen",
-   "age": "1 år",
-   "gender": "Hane",
-   "place": "Akutgruppen, jourhem",
-   "description": "Simba född 2025-07-01\nKön: Hane\nStatus: Kelen, Kattvan\nPäls: Svarttabby med vitt\nKattkompis: Ja en lekfull kattkompis\nÖvrigt: –\nAdoptionsvillkor\nIntresseanmälan\nSimba är en busig och kärleksfull liten kille som älskar leka men också att gosa både med kattkompisar och människor.\nSimba kom till Akutgruppen efter att ha varit ensam som kattunge i ett hem där han lämnades själv i 10 timmar per dag och därav var väldigt understimulerad.\nDet innebär att han fortfarande har ett stort behov av bekräftelse på att man ser honom, att han får vara med och att man både leker och myser med honom.\nHan har en kattkompis i jourhemmet som har hjälp honom men kattkompisen har inte samma behov av lek och jourmänniskornas lek kan bara göra så mycket.\nHan älskar att jaga spön med fjädrar runt i soffan och på balkongen och liknande samt busa med spiraler som han gärna vill att man gömmer under mattan.\nPå kvällarna sover han gärna i jourmattes famn i soffan och på nätterna i sängen på en människas arm eller inkrypen i en människas armhåla.\nSimba behöver en lekfull kattkompis med liknande energi som honom men som också gillar att mysa och vara nära. Han behöver även människor som ser honom, myser med honom, leker med honom och låter honom vara delaktiga spännande saker som att toppnamn paket eller plocka saker. Han älskar sitt leka och spana på saker på balkongen så att ha tillgång till en inätad sådan är ett måste.\nDen som får Simba i sitt liv får världens kärleksfullaste, roligaste och busigaste lilla kille som kommer göra ditt liv både roligare och mysigare!\nSimba",
-   "lat": 59.334,
-   "lon": 18.063,
-   "facts": {
-    "name": "Simba",
-    "booked": true,
-    "born": "2025-07-01",
-    "approxAge": null,
-    "sex": "hane",
-    "coat": "svarttabby med vitt",
-    "longHair": null,
-    "temperament": [
-     "kelen",
-     "lekfull",
-     "social",
-     "energisk"
-    ],
-    "trustsPeople": null,
-    "goodWithKids": null,
-    "goodWithDogs": null,
-    "otherCats": "måste ha kompis",
-    "adoptTogetherWith": [],
-    "indoorOutdoor": null,
-    "health": [],
-    "specialNeeds": false,
-    "diet": null,
-    "homeWanted": "Ett hem med tid för lek och mys, helst tillsammans med en lekfull kattkompis och med tillgång till en inätad balkong.",
-    "background": "Kom till Akutgruppen efter att ha varit ensam kattunge i ett hem där han lämnades själv i upp till 10 timmar per dag.",
-    "bio": "Busig och kärleksfull liten kille som älskar att jaga fjädrar, gosa i armhålan och spana från balkongen. Kompis med lekfart välkommen!",
-    "summary": "Busig, kärleksfull svarttabby-kille som älskar lek, mys och en lekfull kattkompis."
    }
   },
   {
