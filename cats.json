@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:13:28+00:00",
+ "updated": "2026-12-30T09:13:26+00:00",
  "model": "anthropic/claude-haiku-5.5",
  "cats": [
   {
@@ -1960,7 +1960,7 @@
    }
   },
   {
-   "name": "Pothos",
+   "name": "Pothos BOKAD",
    "details": "Kattunge, Pothos född 2026-06-08, Kön: Hane, Status: Tam, Kattvan, Hundvan, Barnvan, Päls: Svart och Vit, Kattkompis: Perseus",
    "images": [
     "https://i0.wp.com/akutgruppen.com/wp-content/uploads/2026/11/Pothos-3049-5.jpg?resize=768%2C1024&ssl=1",
@@ -1981,7 +1981,7 @@
    "lon": 18.063,
    "facts": {
     "name": "Pothos",
-    "booked": false,
+    "booked": true,
     "born": "2026-06-08",
     "approxAge": null,
     "sex": "hane",
@@ -2003,10 +2003,10 @@
     "health": [],
     "specialNeeds": false,
     "diet": null,
-    "homeWanted": "Ett tålmodigt hem tillsammans med kompisen Perseus, där han får tid att trygga sig.",
-    "background": "Född hos kattmamman Rhea tillsammans med kullsyskonen Iris och Istoria.",
-    "bio": "Tuff på mina villkor, men först vid matskålen. Perseus är min partner in crime 😆",
-    "summary": "Tuff upptäckare med rädda inslag, flyttar bara tillsammans med kompisen Perseus."
+    "homeWanted": "Ett hem tillsammans med kompisen Perseus, med tid och tålamod.",
+    "background": "Kattunge från kattmamman Rhea, med kullsyskonen Iris och Istoria.",
+    "bio": "Överallt där det händer, men på mina villkor. Matskålen är dock först, näsan först! 😆",
+    "summary": "Liten svartvit kattunge som upptäcker allt på sina villkor, helst tillsammans med Perseus."
    }
   },
   {
@@ -2062,7 +2062,7 @@
    }
   },
   {
-   "name": "Perseus",
+   "name": "Perseus BOKAD",
    "details": "Kattunge, Perseus född 2026-06-01, Kön: Hane, Status: Tam, Kattvan, Hundvan, Barnvan, Päls: Svart/Vit, Kattkompis: Pothos",
    "images": [
     "https://i0.wp.com/akutgruppen.com/wp-content/uploads/2026/11/Perseus-3042-11.jpg?resize=768%2C1024&ssl=1",
@@ -2085,7 +2085,7 @@
    "lon": 18.063,
    "facts": {
     "name": "Perseus",
-    "booked": false,
+    "booked": true,
     "born": "2026-06-01",
     "approxAge": null,
     "sex": "hane",
@@ -2097,7 +2097,7 @@
      "matglad",
      "energisk"
     ],
-    "trustsPeople": null,
+    "trustsPeople": "ja",
     "goodWithKids": "ja",
     "goodWithDogs": "ja",
     "otherCats": "måste ha kompis",
@@ -2108,10 +2108,10 @@
     "health": [],
     "specialNeeds": false,
     "diet": null,
-    "homeWanted": "Ett hem tillsammans med bästisen Pothos.",
-    "background": "Född i jourhem hos Akutgruppen, son till Maia och kullbror till Nephos och Mythos.",
-    "bio": "Busig gottegris som vill flytta med bästisen Pothos. Lek och mat, tack!",
-    "summary": "Busig, matglad gottegris som vill flytta tillsammans med bästisen Pothos."
+    "homeWanted": "Ett hem där han får flytta tillsammans med bästisen Pothos.",
+    "background": "Född i jourhem hos Akutgruppen, kullbror till Nephos och Mythos, med mamman Maia.",
+    "bio": "Kullens trygga stora kille, busig och alltid redo att leka. Flyttar helst med bästisen Pothos.",
+    "summary": "Busig kullstjärna som älskar att leka, utforska och sno mat, helst tillsammans med Pothos."
    }
   },
   {
