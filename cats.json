@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T09:13:26+00:00",
+ "updated": "2026-12-30T18:13:21+00:00",
  "model": "anthropic/claude-haiku-5.5",
  "cats": [
   {
@@ -350,49 +350,6 @@
     "background": "Hittades skadad i hjulhuset till en lastbil och vårdades på Södra djursjukhuset innan han kom till Katthemmet.",
     "bio": "Jag saknar svans men inte energi. Vill du brottas med mig? 😼",
     "summary": "Busig bruntabby utan svans som älskar att leka och brottas, söker kattvant hem."
-   }
-  },
-  {
-   "name": "Maxwell",
-   "details": "Hankatt, 4 år, Akuthem, Vill ha kompis, Passar i barnfamilj",
-   "images": [
-    "https://www.katthemmet.nu/upl/images/1335680/maxwell2-red.jpg?t=849028800",
-    "https://www.katthemmet.nu/upl/images/1335682/maxwell3-red.jpg?t=849028860",
-    "https://www.katthemmet.nu/upl/images/1335679/maxwell1-red.jpg?t=849028800"
-   ],
-   "link": "https://www.katthemmet.nu/katter/akuthem/maxwell",
-   "source": "Katthemmet",
-   "age": "4 år",
-   "gender": "Hankatt",
-   "place": "Stockholms Katthem, akuthem",
-   "description": "MAXWELL är en bruntabby hankatt född ca 2022.\nHan kom till Katthemmet tillsammans med flera andra katter efter att de levt hemlösa i Säter, Dalarna.\nAkutmatte berättar\nMaxwell är en lekfull och lite busig kille. Han var extremt blyg när han kom hit och gömde sig under sängen. Under den första månaden lämnade han inte sin håla under sängen om de inte var för att gå på lådan eller äta. Men efter många försök och mycket tålamod har han värmt upp mot mig. Nu rör han sig fritt i lägenheten och låter mig klappa honom så länge man är lugn. Han älskar att bli kliad vid sidan av hakan.\nMaxwell skulle behöva en lekkompis. Han går ibland runt i lägenheten och ”ropar” som att han frågar om någon vill leka. Han skulle kunna bo i ett hem med barn men inte för små barn. Han behöver mycket tålamod och tid för att bygga tillit till någon. Men när han väl börjar lita på en så är han en supergo kille.\nVill du erbjuda Maxwell hans för-alltid-hem? Mejla oss på info@katthemmet.nu så förmedlar vi kontakten med akuthemmet.",
-   "lat": 59.4,
-   "lon": 17.95,
-   "facts": {
-    "name": "Maxwell",
-    "booked": false,
-    "born": "2022",
-    "approxAge": null,
-    "sex": "hane",
-    "coat": "bruntabby",
-    "longHair": null,
-    "temperament": [
-     "lekfull",
-     "blyg"
-    ],
-    "trustsPeople": "med tid",
-    "goodWithKids": "äldre barn",
-    "goodWithDogs": null,
-    "otherCats": "gärna kompis",
-    "adoptTogetherWith": [],
-    "indoorOutdoor": "inne",
-    "health": [],
-    "specialNeeds": false,
-    "diet": null,
-    "homeWanted": "Ett för-alltid-hem med tålamod och tid, gärna med äldre barn och en lekkompis.",
-    "background": "Levde hemlös tillsammans med flera andra katter i Säter, Dalarna, och bor nu i ett akuthem.",
-    "bio": "Först gömde jag mig under sängen, nu är jag busig och lekfull. Ge mig tid så blir jag supergo!",
-    "summary": "Busig bruntabby som var skrämd under sängen, nu lekfull och på väg att lita på dig."
    }
   },
   {
