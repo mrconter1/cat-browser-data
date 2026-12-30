@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:13:27+00:00",
+ "updated": "2026-12-30T00:13:28+00:00",
  "model": "anthropic/claude-haiku-5.5",
  "cats": [
   {
@@ -50,7 +50,7 @@
   },
   {
    "name": "Hayden",
-   "details": "Hankatt, 4 månader, Katthem, Specialbehov, Vill ha kompis",
+   "details": "Hankatt, 5 månader, Katthem, Specialbehov, Vill ha kompis",
    "images": [
     "https://www.katthemmet.nu/upl/images/1338801/hayden-red.jpg?t=850924620",
     "https://www.katthemmet.nu/upl/images/1338802/hayden1-red.jpg?t=850924620",
@@ -58,7 +58,7 @@
    ],
    "link": "https://www.katthemmet.nu/katter/katthem/hayden",
    "source": "Katthemmet",
-   "age": "4 månader",
+   "age": "5 månader",
    "gender": "Hankatt",
    "place": "Stockholms Katthem, katthemmet i Stockholm",
    "description": "HAYDEN är en grå/vit hankatt född ca juli 2026.\nHan kom till Katthemmet tillsammans med Marge , Waffle och Ruby via Adelsö katthjälp då de verkade leva hemlösa på Färingsö. De hittade ägaren som dock inte ville ha tillbaka dem.\nHaydens första tid i livet har satt sina spår och ännu är han rätt så rädd för oss människor.\nVi ser därför att han så snabb som möjligt får ett hem där han får sällskap av en snäll kattkompis på max fem år som kan visa honom att det går att lita på oss människor. Han bör inte bo med småbarn, men kattvana, äldre barn går bra.\nÄr du intresserad av att adoptera katt? Boka en tid för besök på Katthemmet.",
@@ -70,7 +70,7 @@
     "born": "2026-07",
     "approxAge": null,
     "sex": "hane",
-    "coat": "grå/vit",
+    "coat": "grå och vit",
     "longHair": null,
     "temperament": [
      "rädd"
@@ -84,10 +84,10 @@
     "health": [],
     "specialNeeds": true,
     "diet": null,
-    "homeWanted": "Ett tålmodigt hem med en snäll kattkompis på max fem år, utan småbarn.",
-    "background": "Hittades hemlös på Färingsö tillsammans med Marge, Waffle och Ruby, via Adelsö katthjälp.",
-    "bio": "Människor är lite läskiga än, men med en snäll kattkompis lär jag mig nog att lita på er.",
-    "summary": "Blyg grå/vit kattunge som behöver en snäll kattkompis och ett tålmodigt hem."
+    "homeWanted": "Ett hem med en snäll kattkompis på max fem år som kan visa honom att det går att lita på människor, helst utan småbarn.",
+    "background": "Kom till Katthemmet tillsammans med Marge, Waffle och Ruby via Adelsö katthjälp efter att ha levt hemlös på Färingsö.",
+    "bio": "Människor är lite skrämmande än så länge. Ge mig en snäll kompis så jobbar vi på det tillsammans.",
+    "summary": "Grå och vit, 5 månader, rädd för människor och behöver en snäll kattkompis och trygghet."
    }
   },
   {
