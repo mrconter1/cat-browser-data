@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:02:06+00:00",
+ "updated": "2026-12-31T12:13:21+00:00",
  "model": "anthropic/claude-haiku-5.5",
  "cats": [
   {
@@ -4715,44 +4715,44 @@
    }
   },
   {
-   "name": "Lita - BOKAD",
-   "details": "Född ca 2025, Innekatt (eventuellt utekatt när hon blivit tryggare), Hon kan kanske bo med kattvana och lugna tonåringar., Vi tror inte hon vill bo med hund., Hennes långa päls kräver regelbunden päls",
+   "name": "Peppar",
+   "details": "Född 2020, Vill få möjlighet att gå ut, Han är en social och gosig katt som gillar sällskap., Eftersom han är långhårig behöver han regelbunden pälsvård., Vi tror att han kan funka bra med barn från s",
    "images": [
-    "https://vallentunakattcenter.se/wp-content/uploads/2026/12/Lita2.webp"
+    "https://vallentunakattcenter.se/wp-content/uploads/2026/12/Peppar.webp"
    ],
-   "link": "https://vallentunakattcenter.se/hemlosa-katter/katter-som-soker-nytt-hem/#Lita",
+   "link": "https://vallentunakattcenter.se/hemlosa-katter/katter-som-soker-nytt-hem/#Peppar",
    "source": "Vallentuna",
-   "age": "1 år",
-   "gender": "Hona",
+   "age": "6 år",
+   "gender": "Hane",
    "place": "Solgläntan, Vallentuna",
-   "description": "Född ca 2025\n\nInnekatt (eventuellt utekatt när hon blivit tryggare)\n\nFina Lita kom till oss ihop med Tarja, Dora och Floor eftersom deras ägare skulle vräkas och inte kunde ta hand om katterna.\n\nLita är den blygaste i gänget hittills, och spanar mest på avstånd. Hon har inte varit aggressiv på något sätt, men tycker det är läskigt att bli klappad och går då helst därifrån.\n\nHon vill flytta tillsammans med en kattkompis här från katthemmet, eller om det redan finns en snäll katt i hemmet sedan innan.\n\nHon kan kanske bo med kattvana och lugna tonåringar.\n\nVi tror inte hon vill bo med hund.\n\nHennes långa päls kräver regelbunden pälsvård.\n\nHar du ett passande hem för denna försiktiga tjej får du gärna skicka in en intresseanmälan!",
+   "description": "Född 2020\n\nVill få möjlighet att gå ut\n\nGulliga Peppar kom till oss efter att hans ägare separerat, vilket gjorde att han behövde vara ensam hemma väldigt mycket.\n\nDet trivdes han inte med så nu söker han efter ett hem där han får möjlighet att gå in och ut som han vill, och med inte alltför mycket ensamtid.\n\nHan är en social och gosig katt som gillar sällskap.\n\nEftersom han är långhårig behöver han regelbunden pälsvård.\n\nVi tror att han kan funka bra med barn från skolåldern.\n\nHan har ingen vana av andra hundar eller katter så vi tror att han passar bäst i ett hem utan annan katt/hund.\n\nPrecis som många andra katter ogillar han att åka bil och blir stressad av det, så det vill han gärna undvika.\n\nHar du ett passande hem för denna fina kille får du gärna skicka in en intresseanmälan!",
    "lat": 59.534,
    "lon": 18.078,
    "facts": {
-    "name": "Lita",
-    "booked": true,
-    "born": "2025",
+    "name": "Peppar",
+    "booked": false,
+    "born": "2020",
     "approxAge": null,
-    "sex": "hona",
-    "coat": "lång päls som kräver regelbunden pälsvård",
+    "sex": "hane",
+    "coat": "långhårig, behöver regelbunden pälsvård",
     "longHair": true,
     "temperament": [
-     "blyg",
-     "rädd"
+     "kelen",
+     "social"
     ],
-    "trustsPeople": "med tid",
+    "trustsPeople": null,
     "goodWithKids": "äldre barn",
     "goodWithDogs": "nej",
-    "otherCats": "gärna kompis",
+    "otherCats": "ensamkatt",
     "adoptTogetherWith": [],
-    "indoorOutdoor": "inne först, sen ute",
+    "indoorOutdoor": "ute",
     "health": [],
     "specialNeeds": false,
     "diet": null,
-    "homeWanted": "Ett lugnt hem med kattvana, helst med en kattkompis och utan hund, gärna med lugna tonåringar.",
-    "background": "Kom till katthemmet tillsammans med Tarja, Dora och Floor när deras ägare skulle vräkas.",
-    "bio": "Jag är lite blyg och spanar helst på avstånd. Klappa mig gärna, men låt mig komma till dig först 🐾",
-    "summary": "Blyg, långhårig tjej som behöver tid och helst en kattkompis. Lugnt hem med tonåringar."
+    "homeWanted": "Ett hem där han kan gå in och ut som han vill, med inte alltför mycket ensamtid och utan annan katt eller hund.",
+    "background": "Kom till katthemmet efter att hans ägare separerat och han fick vara ensam hemma för mycket.",
+    "bio": "Jag är en gosig och social kille som gillar sällskap. Lite långhårig, så borsta gärna mig! 🐱",
+    "summary": "Gosig, social långhårig kille som söker hem med utevistelse och gott om sällskap."
    }
   },
   {
@@ -4838,47 +4838,6 @@
     "background": "Han hade hållit till på en gård en längre tid innan han kom till katthemmet.",
     "bio": "Jag är en stor kille med försiktigt humör. Ge mig lite tid, så spinner jag högljutt 😺",
     "summary": "Stor, snäll och försiktig kille som spinner högt när han litar på dig."
-   }
-  },
-  {
-   "name": "Peppar",
-   "details": "Född 2020, Vill få möjlighet att gå ut, Han är en social och gosig katt som gillar sällskap., Eftersom han är långhårig behöver han regelbunden pälsvård., Vi tror att han kan funka bra med barn från s",
-   "images": [
-    "https://vallentunakattcenter.se/wp-content/uploads/2026/12/Peppar.webp"
-   ],
-   "link": "https://vallentunakattcenter.se/hemlosa-katter/katter-som-soker-nytt-hem/#Peppar",
-   "source": "Vallentuna",
-   "age": "6 år",
-   "gender": "Hane",
-   "place": "Solgläntan, Vallentuna",
-   "description": "Född 2020\n\nVill få möjlighet att gå ut\n\nGulliga Peppar kom till oss efter att hans ägare separerat, vilket gjorde att han behövde vara ensam hemma väldigt mycket.\n\nDet trivdes han inte med så nu söker han efter ett hem där han får möjlighet att gå in och ut som han vill, och med inte alltför mycket ensamtid.\n\nHan är en social och gosig katt som gillar sällskap.\n\nEftersom han är långhårig behöver han regelbunden pälsvård.\n\nVi tror att han kan funka bra med barn från skolåldern.\n\nHan har ingen vana av andra hundar eller katter så vi tror att han passar bäst i ett hem utan annan katt/hund.\n\nPrecis som många andra katter ogillar han att åka bil och blir stressad av det, så det vill han gärna undvika.\n\nHar du ett passande hem för denna fina kille får du gärna skicka in en intresseanmälan!",
-   "lat": 59.534,
-   "lon": 18.078,
-   "facts": {
-    "name": "Peppar",
-    "booked": false,
-    "born": "2020",
-    "approxAge": null,
-    "sex": "hane",
-    "coat": "långhårig, behöver regelbunden pälsvård",
-    "longHair": true,
-    "temperament": [
-     "kelen",
-     "social"
-    ],
-    "trustsPeople": null,
-    "goodWithKids": "äldre barn",
-    "goodWithDogs": "nej",
-    "otherCats": "ensamkatt",
-    "adoptTogetherWith": [],
-    "indoorOutdoor": "ute",
-    "health": [],
-    "specialNeeds": false,
-    "diet": null,
-    "homeWanted": "Ett hem där han kan gå in och ut som han vill, med inte alltför mycket ensamtid och utan annan katt eller hund.",
-    "background": "Kom till katthemmet efter att hans ägare separerat och han fick vara ensam hemma för mycket.",
-    "bio": "Jag är en gosig och social kille som gillar sällskap. Lite långhårig, så borsta gärna mig! 🐱",
-    "summary": "Gosig, social långhårig kille som söker hem med utevistelse och gott om sällskap."
    }
   },
   {
