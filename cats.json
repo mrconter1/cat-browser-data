@@ -1,7 +1,229 @@
 {
- "updated": "2026-12-30T18:13:21+00:00",
+ "updated": "2026-12-31T08:02:06+00:00",
  "model": "anthropic/claude-haiku-5.5",
  "cats": [
+  {
+   "name": "Porcii",
+   "details": "Hankatt, 3 år, Katthem, Vill ha kompis",
+   "images": [
+    "https://www.katthemmet.nu/upl/images/1339899/porcii-1-red.jpg?t=851889960"
+   ],
+   "link": "https://www.katthemmet.nu/katter/katthem/porcii",
+   "source": "Katthemmet",
+   "age": "3 år",
+   "gender": "Hankatt",
+   "place": "Stockholms Katthem, katthemmet i Stockholm",
+   "description": "PORCII är en svart och vit hankatt född ca 2023.\nHan kom till Katthemmet tillsammans med många andra katter efter att ha levt hemlösa i Frögärde.\nFd akuthem berättar; När dom kom till mig var allt nytt och läskigt. Dom kunde ligga en hel dag och trycka under skoställningen tills det blev mörkt, då först vågade dom sig fram och tillbaka till köket. Men Porcii är en nyfiken och modig katt, så undan för undan började han våga röra sig mera fritt.\nIdag rör dom sig fritt i samma rum som mig. Vandrar bakom datorskärmarna på bordet, eller ligger på mattan bredvid och håller koll på läget. Porcii sniffar gärna på handen om man sträcker fram den, men är ännu misstänksam mot rörelser som skulle indikera närkontakt. Han gillar också att vila tillsammans på sängen. Eller att kolla på \"cat tv\" med fåglar och ekorrar. Varje kväll får han jaga några godisar, han är en hejare på att fånga dem i luften med båda tassarna. Jakt verkar vara en viktig del av hans liv.",
+   "lat": 59.294,
+   "lon": 18.085,
+   "facts": {
+    "name": "Porcii",
+    "booked": false,
+    "born": "2023",
+    "approxAge": null,
+    "sex": "hane",
+    "coat": "svart och vit",
+    "longHair": null,
+    "temperament": [
+     "nyfiken",
+     "lekfull",
+     "energisk"
+    ],
+    "trustsPeople": "med tid",
+    "goodWithKids": null,
+    "goodWithDogs": null,
+    "otherCats": "gärna kompis",
+    "adoptTogetherWith": [],
+    "indoorOutdoor": null,
+    "health": [],
+    "specialNeeds": false,
+    "diet": null,
+    "homeWanted": null,
+    "background": "Kom till Katthemmet tillsammans med många andra katter efter att ha levt hemlös i Frögärde.",
+    "bio": "Jag sniffar gärna på din hand, men snabba rörelser är misstänkta. Godis i luften fångar jag direkt!",
+    "summary": "Svartvit nyfiken hane som jagar godis i luften och vill ha en kompis att dela jakten med."
+   }
+  },
+  {
+   "name": "Copci",
+   "details": "Hankatt, 5 år, Katthem, Vill ha kompis",
+   "images": [
+    "https://www.katthemmet.nu/upl/images/1339897/copci-1-red.jpg?t=851889960",
+    "https://www.katthemmet.nu/upl/images/1339898/copci-5-red.jpg?t=851889960"
+   ],
+   "link": "https://www.katthemmet.nu/katter/katthem/copci",
+   "source": "Katthemmet",
+   "age": "5 år",
+   "gender": "Hankatt",
+   "place": "Stockholms Katthem, katthemmet i Stockholm",
+   "description": "COPCI är en svart och vit hankatt född ca 2021.\nHan kom till Katthemmet efter att ha levt hemlös tillsammans med många andra katter i Frögärde.\nFd akuthem berättar;\nNär han och Porcii kom till mig var allt nytt och läskigt. Dom kunde ligga en hel dag och trycka under skoställningen tills det blev mörkt, då först vågade dom sig fram och tillbaka till köket. Men på en liten kamera kunde jag se att när han var tillsammans med Porcii levde han upp. Det dröjde innan han vågade vistas i samma rum som mig. Ofta satt han lite längre bort och iakttog. Idag kommer han gärna till samma rum, och ibland deltar han i leken med vippan eller så skyndar han förbi Porcii vilda lek in under sängen. Jag tolkar det som att han deltar på sitt sätt och vill vara en i gänget. Han ligger gärna lite snajsigt med en armen på tröskeln och håller koll, eller sitter i fönstret och spanar ut på gården.",
+   "lat": 59.294,
+   "lon": 18.085,
+   "facts": {
+    "name": "Copci",
+    "booked": false,
+    "born": "2021",
+    "approxAge": null,
+    "sex": "hane",
+    "coat": "svart och vit",
+    "longHair": null,
+    "temperament": [
+     "blyg",
+     "nyfiken",
+     "lekfull"
+    ],
+    "trustsPeople": "med tid",
+    "goodWithKids": null,
+    "goodWithDogs": null,
+    "otherCats": "gärna kompis",
+    "adoptTogetherWith": [],
+    "indoorOutdoor": null,
+    "health": [],
+    "specialNeeds": false,
+    "diet": null,
+    "homeWanted": "Ett hem där han får en kompis.",
+    "background": "Levde hemlös i Frögärde tillsammans med många andra katter innan han kom till Katthemmet.",
+    "bio": "Först lite skygg, sen med i leken. Jag spanar gärna från fönstret, helst med en kompis bredvid.",
+    "summary": "Blyg början, sen lekfull vän som spanar från fönstret och gärna vill ha en kompis."
+   }
+  },
+  {
+   "name": "Hampton",
+   "details": "Hankatt, 6 månader, Katthem, Vill ha kompis, Passar i barnfamilj",
+   "images": [
+    "https://www.katthemmet.nu/upl/images/1339893/hampton-7-red.jpg?t=851889840",
+    "https://www.katthemmet.nu/upl/images/1339894/hampton-red.jpg?t=851889840",
+    "https://www.katthemmet.nu/upl/images/1339892/hampton-5-red.jpg?t=851889840",
+    "https://www.katthemmet.nu/upl/images/1339902/hampton1-red.jpg?t=851930700"
+   ],
+   "link": "https://www.katthemmet.nu/katter/katthem/hampton",
+   "source": "Katthemmet",
+   "age": "6 månader",
+   "gender": "Hankatt",
+   "place": "Stockholms Katthem, katthemmet i Stockholm",
+   "description": "Hampton är en svart och vit hankatt född ca juni 2026.\nHan kom till Katthemmet tillsammans med många andra katter efter att de bott i ett hem i Tranås där situationen spårat ut och katterna förökat sig okontrollerat.\nFd akutmatte berättar:\nBurre och Hampton är två supersnälla katter, som gillar mitt sällskap men inte närkontakt. De trivs väldigt bra med varandra, och både busar ihop och myser ihop.\nHampton är den mer försiktiga av killarna, han möter mig gärna med ett gulligt litet fräs. Han är lite långsammare än Burre, och har en mjukare personlighet. Hans blick får en att smälta, det är som att han verkligen söker kontakt fast han inte riktigt törs komma nära. Om någon av killarna är en blivande knäkatt så är det han!\nHampton leker och busar gärna med Burre, men han kan även leka länge på egen hand, helt inne i sin egen värld. Mitt klösträd har en hängmatta, och det är hans favoritplats. Där ligger han och spanar ut genom fönstret. Det är något lite obestämbart \"Tjuren Ferdinand\" över honom.\nHampton håller lite längre säkerhetsavstånd till mig än Burre, men även han söker ändå mitt sällskap.\nBurre & Hampton söker nu ett hem utan småbarn där dom kan få tid att utvecklas till ännu tryggare katter.\nÄr du intresserad av att adoptera katt? Boka en tid för besök på Katthemmet.",
+   "lat": 59.294,
+   "lon": 18.085,
+   "facts": {
+    "name": "Hampton",
+    "booked": false,
+    "born": "2026-06",
+    "approxAge": null,
+    "sex": "hane",
+    "coat": "svart och vit",
+    "longHair": null,
+    "temperament": [
+     "lekfull",
+     "lugn",
+     "blyg"
+    ],
+    "trustsPeople": "med tid",
+    "goodWithKids": "nej",
+    "goodWithDogs": null,
+    "otherCats": "måste ha kompis",
+    "adoptTogetherWith": [
+     "Burre"
+    ],
+    "indoorOutdoor": null,
+    "health": [],
+    "specialNeeds": false,
+    "diet": null,
+    "homeWanted": "Ett hem utan småbarn där han och Burre får tid att bli ännu tryggare katter.",
+    "background": "Kom till Katthemmet från ett hem i Tranås där situationen spårat ut och katterna förökat sig okontrollerat.",
+    "bio": "Jag fräser lite först, sen smälter jag. Busar gärna med Burre och spanar ut genom fönstret från hängmattan.",
+    "summary": "Försiktig busig svartvit kille som smälter av blicken, helst tillsammans med Burre."
+   }
+  },
+  {
+   "name": "Adoja",
+   "details": "Honkatt, 3 år, Katthem, Vill ha kompis",
+   "images": [
+    "https://www.katthemmet.nu/upl/images/1339896/adoja-5-red.jpg?t=851889840",
+    "https://www.katthemmet.nu/upl/images/1339895/adoja-1-red.jpg?t=851889840"
+   ],
+   "link": "https://www.katthemmet.nu/katter/katthem/adoja",
+   "source": "Katthemmet",
+   "age": "3 år",
+   "gender": "Honkatt",
+   "place": "Stockholms Katthem, katthemmet i Stockholm",
+   "description": "ADOJA är en bruntigrérad honkatt född ca 2023.\nHon kom till oss efter att ha levt i ett missärhem där katterna förökade sig okontrollerat.\nNär Adoja först kom till oss var hon väldigt rädd och ville fly så fort vi kom in till hennes rum. Hon är fortfarande avvaktande kring oss tvåbenta men har verkligen lugnat sig och ligger ibland avslappnat och blinkar åt oss. Favoritplatsen är där hon kan ligga högt upp och där hon har bra utsikt över sin omgivning.\nAdoja söker ett lugnt och tålmodigt hem, utan barn, där hon kan få en snäll kattkompis.\nÄr du intresserad av att adoptera katt? Boka en tid för besök på Katthemmet.",
+   "lat": 59.294,
+   "lon": 18.085,
+   "facts": {
+    "name": "Adoja",
+    "booked": false,
+    "born": "2023",
+    "approxAge": null,
+    "sex": "hona",
+    "coat": "bruntigrérad",
+    "longHair": null,
+    "temperament": [
+     "lugn",
+     "blyg"
+    ],
+    "trustsPeople": "med tid",
+    "goodWithKids": "nej",
+    "goodWithDogs": null,
+    "otherCats": "gärna kompis",
+    "adoptTogetherWith": [],
+    "indoorOutdoor": null,
+    "health": [],
+    "specialNeeds": false,
+    "diet": null,
+    "homeWanted": "Ett lugnt och tålmodigt hem utan barn, där hon kan få en snäll kattkompis.",
+    "background": "Kom från ett missärhem där katterna förökade sig okontrollerat.",
+    "bio": "Jag är lite försiktig med nya tvåbenta, men blinkar gärna när jag litar på dig. Tålamod ger kärlek!",
+    "summary": "Lugn bruntigrerad dam som blinkar när hon litar på dig och vill ha en snäll kattkompis."
+   }
+  },
+  {
+   "name": "Burre",
+   "details": "Hankatt, 6 månader, Katthem, Vill ha kompis, Passar i barnfamilj",
+   "images": [
+    "https://www.katthemmet.nu/upl/images/1339887/burre-2-red.jpg?t=851889840",
+    "https://www.katthemmet.nu/upl/images/1339889/burre-13-red.jpg?t=851889840",
+    "https://www.katthemmet.nu/upl/images/1339890/burre-red.jpg?t=851889840",
+    "https://www.katthemmet.nu/upl/images/1339888/burre-3-red.jpg?t=851889840"
+   ],
+   "link": "https://www.katthemmet.nu/katter/katthem/namnlos",
+   "source": "Katthemmet",
+   "age": "6 månader",
+   "gender": "Hankatt",
+   "place": "Stockholms Katthem, katthemmet i Stockholm",
+   "description": "BURRE är en svart och vit hankatt född ca juni 2026.\nHan kom till Katthemmet tillsammans med många andra katter efter att de bott i ett hem i Tranås där situationen spårat ut och katterna förökat sig okontrollerat.\nFd akutmatte berättar:\nBurre och Hampton är två supersnälla katter, som gillar mitt sällskap men inte närkontakt. De trivs väldigt bra med varandra, och både busar ihop och myser ihop.\nBurre är den snabbaste, livligaste och mest nyfikna av katterna. Han är även lite framfusig, och är först på i både lek och när det gäller mat eller godis. Eftersom Hampton är lita långsammare i vändningarna får man hålla lite koll så att inte Burre dominerar allt för mycket. Burre har även en annan sida, när han gärna ligger nära mig i soffan och trivs i mitt sällskap, så länge inte min hand kommer i närheten, då drar han snabbt. Det kommer att ta lite tid innan han blir bekväm med beröring. Jag tror inte man ska forsera det med risk för att händer blir ännu läskigare, utan han får ta det i sin egen takt.\nBurre & Hampton söker nu ett hem utan småbarn där dom kan få tid att utvecklas till ännu tryggare katter.\nÄr du intresserad av att adoptera katt? Boka en tid för besök på Katthemmet.",
+   "lat": 59.294,
+   "lon": 18.085,
+   "facts": {
+    "name": "Burre",
+    "booked": false,
+    "born": "2026-06",
+    "approxAge": null,
+    "sex": "hane",
+    "coat": "svart och vit",
+    "longHair": null,
+    "temperament": [
+     "energisk",
+     "nyfiken",
+     "lekfull",
+     "bestämd"
+    ],
+    "trustsPeople": "med tid",
+    "goodWithKids": "nej",
+    "goodWithDogs": null,
+    "otherCats": "måste ha kompis",
+    "adoptTogetherWith": [
+     "Hampton"
+    ],
+    "indoorOutdoor": null,
+    "health": [],
+    "specialNeeds": false,
+    "diet": null,
+    "homeWanted": "Ett hem utan småbarn där de får tid att utvecklas till ännu tryggare katter.",
+    "background": "Kom från ett hem i Tranås där katterna förökat sig okontrollerat.",
+    "bio": "Jag är snabbast, nyfiken och först på godiset. Mysa gärna bredvid i soffan, men håll handen borta.",
+    "summary": "Livlig svart-vit kompisgosse som ska flytta ihop med Hampton till ett hem utan småbarn."
+   }
+  },
   {
    "name": "Malena 2",
    "details": "Honkatt, 2 år, Akuthem, Specialbehov",
@@ -1286,47 +1508,47 @@
    }
   },
   {
-   "name": "Sigri",
-   "details": "Honkatt, 9 år, Katthem, Specialbehov",
+   "name": "Alto",
+   "details": "Hankatt, 5 år, Katthem, Passar i barnfamilj",
    "images": [
-    "https://www.katthemmet.nu/upl/images/1337012/sigri-4-red.jpg?t=849645540",
-    "https://www.katthemmet.nu/upl/images/1337014/sigri-8-red.jpg?t=849645540",
-    "https://www.katthemmet.nu/upl/images/1337013/sigri-5-red.jpg?t=849645540"
+    "https://www.katthemmet.nu/upl/images/1314162/alto-3-red.jpg?t=847544400",
+    "https://www.katthemmet.nu/upl/images/1314163/alto-red.jpg?t=847544400"
    ],
-   "link": "https://www.katthemmet.nu/katter/katthem/sigri",
+   "link": "https://www.katthemmet.nu/katter/katthem/alto",
    "source": "Katthemmet",
-   "age": "9 år",
-   "gender": "Honkatt",
+   "age": "5 år",
+   "gender": "Hankatt",
    "place": "Stockholms Katthem, katthemmet i Stockholm",
-   "description": "SIGRI är en svartsköldpadda och vit hona född i april 2017.\nHon kom till Katthemmet tillsammans med sina syskon Sigfast och Sigvid ett vanvårdshem i Sala. Hon fick ett hem i juli 2017 men kom tillbaka till oss i oktober 2026 då familjen och detta stressade Sigri så att hon kunde attackera gästers fötter. Här på Katthemmet har hon inte visat den sidan en enda gång.\nFd husse berättar:\nSigri, eller Frallan som vi kallat henne, är en otroligt mysig och kärleksfull katt när hon är med människor hon känner sig trygg med. Hon älskar kli och klappar och tackar gärna ja till en stund i knät. När hon känner sig säker är hon en riktig liten kärleksboll!\nSen vi fick barn har hon blivit mer rädd och reserverad mot främmande människor. Hon är känslig för plötsliga rörelser och ljud och kan, när hon känner sig otrygg eller trängd, fräsa och vifta med tassen för att markera avstånd. I stressade situationer kan hon ibland även reagera mot personer hon vanligtvis känner sig trygg med. När lugnet väl återvänder kommer hennes gosiga jag så småningom fram igen.\nSigri söker nu ett lugnt, kattvant hem utan barn.\nÄr du intresserad av att adoptera katt? Boka en tid för besök på Katthemmet.",
+   "description": "ALTO är en bruntigré färgad hankatt född ca 2021.\nHan kom till Katthemmet tillsammans med bland andra Aram från ett vanvårdshem där katterna förökade sig okontrollerat och inte togs omhand. Han fick ett hem i september 2026 men kom tillbaka till oss i december 2026 då han var för aktiv och lekte så pass hårt att hemmets andra katt blev rädd för honom.\nFd ägare berättar; Alto en charmig liten upptäckare med stor personlighet och ett hjärta av guld. Han är en underbart rar, mycket nyfiken och lekfull kille med massor av energi och livsglädje. Han älskar att upptäcka nya saker, leka med sina leksaker och framför allt busa med andra katter. Han är mycket godismotiverad, intelligent och ivrig att lära sig nya saker – kanske blir han din nästa lilla trickmästare?Trots en tuff start i livet har Alto gjort fantastiska framsteg. Han har upptäckt hur härligt det är med mänsklig närhet, klappar och gos. Han är ännu ingen knäkatt, men fullkomligt vältrar sig i kärlek och uppmärksamhet när han själv får bestämma.Alto är fortfarande lite försiktig i vissa situationer, men med tålamod, kärlek och respekt för hans egen takt växer tilliten för varje dag. Det här är en alldeles speciell liten kille med så mycket kärlek och personlighet att ge.\nHan behöver bara få landa i rätt hem, hos någon som ser vilken fantastisk katt han är och ger honom möjligheten att fortsätta utvecklas. Alto vill komma till ett hem utan småbarn där han kan få en lekfull och aktiv kattkompis.\nÄr du intresserad av att adoptera katt? Boka en tid för besök på Katthemmet.",
    "lat": 59.294,
    "lon": 18.085,
    "facts": {
-    "name": "Sigri",
+    "name": "Alto",
     "booked": false,
-    "born": "2017-04",
+    "born": "2021",
     "approxAge": null,
-    "sex": "hona",
-    "coat": "svartsköldpadda och vit",
+    "sex": "hane",
+    "coat": "bruntigré",
     "longHair": null,
     "temperament": [
-     "kelen",
-     "rädd",
-     "bestämd"
+     "nyfiken",
+     "lekfull",
+     "energisk",
+     "kelen"
     ],
     "trustsPeople": "med tid",
-    "goodWithKids": "nej",
+    "goodWithKids": "äldre barn",
     "goodWithDogs": null,
-    "otherCats": null,
+    "otherCats": "gärna kompis",
     "adoptTogetherWith": [],
     "indoorOutdoor": null,
     "health": [],
-    "specialNeeds": true,
+    "specialNeeds": false,
     "diet": null,
-    "homeWanted": "Ett lugnt, kattvant hem utan barn.",
-    "background": "Kom från ett vanvårdshem i Sala och återkom till Katthemmet 2026 efter en tid hos en familj med barn.",
-    "bio": "Kli och klappar? Ja tack! Men ge mig lugn och ro, inga barn och tid att lita på dig, så blir jag en kärleksboll.",
-    "summary": "Gosig svartsköldpadda som vill ha ett lugnt hem utan barn och tid att bli trygg."
+    "homeWanted": "Ett hem utan småbarn, helst med en lekfull och aktiv kattkompis.",
+    "background": "Kom från ett vanvårdshem där katterna förökade sig okontrollerat; tidigare adopterad men återlämnad för att han var för aktiv.",
+    "bio": "Nyfiken upptäckare med hjärta av guld. Godis och lek är min grej, kattkompis gärna!",
+    "summary": "Lekfull, nyfiken bruntigré som älskar godis och vill ha en aktiv kattkompis."
    }
   },
   {
