@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:13:31+00:00",
+ "updated": "2027-01-01T15:13:20+00:00",
  "model": "anthropic/claude-haiku-5.5",
  "cats": [
   {
@@ -579,8 +579,9 @@
    "name": "Abtin",
    "details": "Hankatt, 2 år, Katthem, Specialbehov, Vill ha kompis",
    "images": [
-    "https://www.katthemmet.nu/upl/images/1337065/abtin-5-red.jpg?t=849725460",
-    "https://www.katthemmet.nu/upl/images/1337066/abtin-6-red.jpg?t=849725460"
+    "https://www.katthemmet.nu/upl/images/1339940/abtin-2-red.jpg?t=852134460",
+    "https://www.katthemmet.nu/upl/images/1339937/abtin-4-red.jpg?t=852134040",
+    "https://www.katthemmet.nu/upl/images/1339941/amaya-och-abtin-4-red.jpg?t=852134520"
    ],
    "link": "https://www.katthemmet.nu/katter/katthem/abtin",
    "source": "Katthemmet",
@@ -622,9 +623,9 @@
    "name": "Amaya",
    "details": "Honkatt, 3 år, Katthem, Specialbehov, Vill ha kompis",
    "images": [
-    "https://www.katthemmet.nu/upl/images/1335606/amaya-2-red.jpg?t=849016380",
-    "https://www.katthemmet.nu/upl/images/1335607/amaya-2-red1.jpg?t=849016380",
-    "https://www.katthemmet.nu/upl/images/1336457/amaya1-red.jpg?t=849436260"
+    "https://www.katthemmet.nu/upl/images/1339938/amaya-6-red.jpg?t=852134040",
+    "https://www.katthemmet.nu/upl/images/1339939/amaya-6-red.jpg?t=852134040",
+    "https://www.katthemmet.nu/upl/images/1335607/amaya-2-red1.jpg?t=849016380"
    ],
    "link": "https://www.katthemmet.nu/katter/katthem/amaya",
    "source": "Katthemmet",
