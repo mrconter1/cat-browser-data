@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T13:53:08+00:00",
+ "updated": "2027-01-02T15:31:04+00:00",
  "model": "anthropic/claude-haiku-5.5",
  "cats": [
   {
@@ -575,51 +575,6 @@
     "background": "Kom från ett misärhem där katterna förökat sig okontrollerat.",
     "bio": "Jag är svart och lite skeptisk, men mat och lek gör mig modigare. Ge mig tid, så ser vi.",
     "summary": "Svart hankatt, född ca 2024, som tinar upp sakta och söker ett lugnt kattvant hem."
-   }
-  },
-  {
-   "name": "Amaya",
-   "details": "Honkatt, 3 år, Katthem, Specialbehov, Vill ha kompis",
-   "images": [
-    "https://www.katthemmet.nu/upl/images/1339938/amaya-6-red.jpg?t=852134040",
-    "https://www.katthemmet.nu/upl/images/1339939/amaya-6-red.jpg?t=852134040",
-    "https://www.katthemmet.nu/upl/images/1335607/amaya-2-red1.jpg?t=849016380"
-   ],
-   "link": "https://www.katthemmet.nu/katter/katthem/amaya",
-   "source": "Katthemmet",
-   "age": "3 år",
-   "gender": "Honkatt",
-   "place": "Stockholms Katthem, katthemmet i Stockholm",
-   "description": "AMAYA är en svart honkatt med vit medaljong på bröstet född ca 2023.\nHon kom till Katthemmet tillsammans med bland andra Addam , Adante och Abtin från ett misärshem där katterna förökat sig okontrollerat och inte togs omhand.\nNär Amaya först kom till oss var mager, rädd och full av löss, mask och öronskabb. Idag har hon ätit upp sig och är fri från alla parasiter. Hon är inte i närheten av lika rädd men hon är fortsatt tveksamt inställd till oss människor. Hon behöver få komma till ett kattvant, lugnt hem, utan barn, som ger henne tid att utvecklas till den trygga och sociala katt vi vet gömmer sig där inne.\nÄr du intresserad av att adoptera katt? Boka en tid för besök på Katthemmet.",
-   "lat": 59.294,
-   "lon": 18.085,
-   "facts": {
-    "name": "Amaya",
-    "booked": false,
-    "born": "2023",
-    "approxAge": null,
-    "sex": "hona",
-    "coat": "svart med vit medaljong på bröstet",
-    "longHair": null,
-    "temperament": [
-     "rädd"
-    ],
-    "trustsPeople": "med tid",
-    "goodWithKids": "nej",
-    "goodWithDogs": null,
-    "otherCats": "gärna kompis",
-    "adoptTogetherWith": [],
-    "indoorOutdoor": null,
-    "health": [
-     "löss, mask och öronskabb vid ankomst, nu behandlad och fri från parasiter",
-     "mager vid ankomst, har ätit upp sig"
-    ],
-    "specialNeeds": true,
-    "diet": null,
-    "homeWanted": "Ett kattvant, lugnt hem utan barn som ger henne tid att utvecklas.",
-    "background": "Kom från ett misärshem där katterna förökat sig okontrollerat.",
-    "bio": "Svart med vit medaljong, skygg än men bakom gardinen väntar en social tjej. Ge mig tid 🐾",
-    "summary": "Svart honkatt med medaljong, skygg men social under ytan; söker lugnt hem utan barn."
    }
   },
   {
@@ -1465,50 +1420,6 @@
     "background": "Kom från en kattkoloni i Tärnsjö och har bott i två hem som inte fungerade.",
     "bio": "Slowblinks är mitt hej. Snäll kattkompis sökes, klappar får vi öva på med godis.",
     "summary": "Saturn, 8 år svartsköldpadda, söker snäll kattkompis och ett tålmodigt hem"
-   }
-  },
-  {
-   "name": "Alto",
-   "details": "Hankatt, 5 år, Katthem, Passar i barnfamilj",
-   "images": [
-    "https://www.katthemmet.nu/upl/images/1314162/alto-3-red.jpg?t=847544400",
-    "https://www.katthemmet.nu/upl/images/1314163/alto-red.jpg?t=847544400"
-   ],
-   "link": "https://www.katthemmet.nu/katter/katthem/alto",
-   "source": "Katthemmet",
-   "age": "5 år",
-   "gender": "Hankatt",
-   "place": "Stockholms Katthem, katthemmet i Stockholm",
-   "description": "ALTO är en bruntigré färgad hankatt född ca 2021.\nHan kom till Katthemmet tillsammans med bland andra Aram från ett vanvårdshem där katterna förökade sig okontrollerat och inte togs omhand. Han fick ett hem i september 2026 men kom tillbaka till oss i december 2026 då han var för aktiv och lekte så pass hårt att hemmets andra katt blev rädd för honom.\nFd ägare berättar; Alto en charmig liten upptäckare med stor personlighet och ett hjärta av guld. Han är en underbart rar, mycket nyfiken och lekfull kille med massor av energi och livsglädje. Han älskar att upptäcka nya saker, leka med sina leksaker och framför allt busa med andra katter. Han är mycket godismotiverad, intelligent och ivrig att lära sig nya saker – kanske blir han din nästa lilla trickmästare?Trots en tuff start i livet har Alto gjort fantastiska framsteg. Han har upptäckt hur härligt det är med mänsklig närhet, klappar och gos. Han är ännu ingen knäkatt, men fullkomligt vältrar sig i kärlek och uppmärksamhet när han själv får bestämma.Alto är fortfarande lite försiktig i vissa situationer, men med tålamod, kärlek och respekt för hans egen takt växer tilliten för varje dag. Det här är en alldeles speciell liten kille med så mycket kärlek och personlighet att ge.\nHan behöver bara få landa i rätt hem, hos någon som ser vilken fantastisk katt han är och ger honom möjligheten att fortsätta utvecklas. Alto vill komma till ett hem utan småbarn där han kan få en lekfull och aktiv kattkompis.\nÄr du intresserad av att adoptera katt? Boka en tid för besök på Katthemmet.",
-   "lat": 59.294,
-   "lon": 18.085,
-   "facts": {
-    "name": "Alto",
-    "booked": false,
-    "born": "2021",
-    "approxAge": null,
-    "sex": "hane",
-    "coat": "bruntigré",
-    "longHair": null,
-    "temperament": [
-     "nyfiken",
-     "lekfull",
-     "energisk",
-     "kelen"
-    ],
-    "trustsPeople": "med tid",
-    "goodWithKids": "äldre barn",
-    "goodWithDogs": null,
-    "otherCats": "gärna kompis",
-    "adoptTogetherWith": [],
-    "indoorOutdoor": null,
-    "health": [],
-    "specialNeeds": false,
-    "diet": null,
-    "homeWanted": "Ett hem utan småbarn, helst med en lekfull och aktiv kattkompis.",
-    "background": "Kom från ett vanvårdshem där katterna förökade sig okontrollerat; tidigare adopterad men återlämnad för att han var för aktiv.",
-    "bio": "Nyfiken upptäckare med hjärta av guld. Godis och lek är min grej, kattkompis gärna!",
-    "summary": "Lekfull, nyfiken bruntigré som älskar godis och vill ha en aktiv kattkompis."
    }
   },
   {
